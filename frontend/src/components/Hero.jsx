@@ -5,7 +5,9 @@ import { scrollToId } from "../lib/scroll";
 
 export const Hero = () => {
   const ref = useRef(null);
-  const [isDesktop, setIsDesktop] = useState(true);
+  const [isDesktop, setIsDesktop] = useState(
+    () => typeof window !== "undefined" && window.matchMedia("(min-width: 1024px)").matches
+  );
   useEffect(() => {
     const mq = window.matchMedia("(min-width: 1024px)");
     const update = () => setIsDesktop(mq.matches);
@@ -94,14 +96,14 @@ export const Hero = () => {
 
         <motion.div
           style={{ y: isDesktop ? imgY : 0 }}
-          initial={{ opacity: 0, scale: 0.94 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 1.6, delay: 0.6, ease: [0.16, 1, 0.3, 1] }}
           className="relative mt-12 mb-8 lg:mt-0 lg:mb-0"
         >
+          <div className="hero-portrait-in relative">
           <div className="rounded-[2rem] border border-gold/20 overflow-hidden shadow-[0_30px_80px_rgba(0,0,0,0.6)]">
             <img
               src="/images/hero-portrait.webp"
+              fetchPriority="high"
+              decoding="async"
               alt="Virginia Cesarini, The Vibe Curator"
               className="w-full h-[380px] sm:h-[480px] lg:h-[560px] object-cover object-[center_20%]"
             />
@@ -113,6 +115,7 @@ export const Hero = () => {
             <p className="font-serif italic text-cream/90 text-lg mt-1">
               Atmosphere is everything.
             </p>
+          </div>
           </div>
         </motion.div>
       </div>

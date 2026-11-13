@@ -103,3 +103,16 @@
 ::-webkit-scrollbar-thumb:hover { background: #5C131D; }
 
 img { user-select: none; }
+
+/* Hero portrait entrance — pure CSS so the final state is held by the
+   browser (fill-mode: both) with no JS hand-off frame at the end. */
+@keyframes hero-portrait-in {
+    from { opacity: 0; transform: translate3d(0, 24px, 0) scale(0.97); }
+    to   { opacity: 1; transform: none; }
+}
+.hero-portrait-in {
+    animation: hero-portrait-in 1.6s cubic-bezier(0.16, 1, 0.3, 1) 0.6s both;
+}
+@media (prefers-reduced-motion: reduce) {
+    .hero-portrait-in { animation: none; }
+}
