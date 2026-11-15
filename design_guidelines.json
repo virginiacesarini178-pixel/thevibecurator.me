@@ -1,40 +1,224 @@
 {
-  "project_name": "Wool & Whispers Case Study",
-  "theme": "Dark Luxury Sensory Knitwear Event",
-  "background_color": "#24070A",
-  "color_palette": {
-    "background": "#24070A",
-    "primary_burgundy": "#5B121B",
-    "accent_gold": "#D4AF37",
-    "cream_text": "#FDFBF7",
-    "muted_rose": "#9E5A63"
+  "title": "Visual Identity & Editorial Art Direction Proposal - The Vibe Curator",
+  "version": "2.0.0-PROPOSAL",
+  "status": "AWAITING_CLIENT_APPROVAL",
+  "client": "The Vibe Curator",
+  "project_scope": "Design Refinement Blueprint & Recomposition Proposal (Non-Code Phase)",
+  "language": "English",
+  "concept_statement": {
+    "headline": "Theatrical Art Deco Meets Cabinet of Curiosities",
+    "narrative": "The Vibe Curator is transformed from a flat digital layout into an intimate, tactile theatrical programme and archival cabinet of curiosities. By blending the geometric elegance of 1920s playbills, vintage ticket ephemera, and editorial bookmaking with rich textural warmth, every section unfolds like a scene in a staged performance. The visual identity eschews corporate minimalism and repetitive card grids in favor of asymmetrical editorial compositions, stepped geometric frames, specimen labels, ticket stubs, and unexpected typography scales—while strictly honoring the core brand typography (Limelight), rich heritage palette, and narrative copy.",
+    "core_aesthetic_pillars": [
+      "Theatrical Art Deco: Stepped corners, double-rule framing, gold filigree accents, and chapter-style Scene/Act markers inspired by high-society playbills.",
+      "Independent Editorial Design: Variable grid rhythms, magazine pull-quote offsets, asymmetric column balances, and bespoke chapter headers.",
+      "Cabinet of Curiosities Feeling: Specimen index labels, brass corner accents, ticket-stub notch cutouts, and tactile archival overlays that give digital content a physical, collectible presence."
+    ]
   },
-  "image_urls": {
-    "wool_hero": {
-      "url": "https://images.unsplash.com/photo-1634120455427-d4db69777fdc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwxfHxrbml0dGVkJTIwY2FzaG1lcmUlMjB3b29sJTIwYmxhbmtldCUyMGZvbGRzfGVufDB8fHx8MTc5MDg4MTIwNHww&ixlib=rb-4.1.0&q=85",
-      "description": "Soft organic folds of luxury cream and camel ribbed cashmere knitwear in warm moody light with unmistakable ribbed knit structure and cashmere drape."
+  "non_negotiable_elements": {
+    "fonts": {
+      "headings": "Limelight (kept strictly unchanged for all primary headlines and section titles)",
+      "body_and_accents": "Existing brand typography stack preserved intact"
     },
-    "wool_drape": {
-      "url": "https://images.unsplash.com/photo-1633972767447-5098f0322a45?crop=entropy&cs=srgb&fm=jpg&ixid=M3w0NjA1NDh8MHwxfHNlYXJjaHwzfHxjbG9zZSUyMHVwJTIwa25pdHRlZCUyMHN3ZWF0ZXIlMjB0ZXh0dXJlJTIwZGFyayUyMHdhcm18ZW58MHx8fHwxNzkwODgxMjAwfDA&ixlib=rb-4.1.0&q=85",
-      "description": "Stacked heavy-knit sweaters showing rich oatmeal and ribbed knit stitches in warm, dim ambient lighting."
+    "hex_palette": {
+      "ink": "#24070A",
+      "burgundy": "#3B0C11",
+      "wine": "#5C131D",
+      "velvet": "#7A1C26",
+      "espresso": "#1A100C",
+      "cream": "#FDFBF7",
+      "creammute": "#F4EFE6",
+      "gold": "#C5A059",
+      "goldlight": "#E2C382"
     },
-    "wool_knit_macro": {
-      "url": "https://images.unsplash.com/photo-1731863891878-8b6bb3bf277e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHw0fHxidXJndW5keSUyMGtuaXQlMjB3b29sJTIwdGV4dHVyZXxlbnwwfHx8fDE3OTA4ODEyMDR8MA&ixlib=rb-4.1.0&q=85",
-      "description": "Extreme macro close-up of deep burgundy chunky loop knit stitches with visible yarn loops and hand-crafted texture."
-    },
-    "wool_yarn": {
-      "url": "https://images.unsplash.com/photo-1670764732262-331943e5af5e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3Mzl8MHwxfHNlYXJjaHw0fHx3b29sJTIweWFybiUyMHNrZWlucyUyMGNvenklMjB0ZXh0dXJlfGVufDB8fHx8MTc5MDg4MTIwMHww&ixlib=rb-4.1.0&q=85",
-      "description": "Close-up of natural cream wool yarn skeins showing soft twisted fibers and organic yarn strand structure."
-    },
-    "wool_cable_knit": {
-      "url": "https://images.unsplash.com/photo-1643313260651-9c335822ecde?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNDR8MHwxfHNlYXJjaHwxfHxjaHVua3klMjBjYWJsZSUyMGtuaXQlMjBmYWJyaWMlMjB0ZXh0dXJlfGVufDB8fHx8MTc5MDg4MTIwMHww&ixlib=rb-4.1.0&q=85",
-      "description": "Clean close-up of chunky cable knit white wool fabric with bold interlocking knit loops and prominent stitch definition."
-    },
-    "wool_craft_burgundy": {
-      "url": "https://images.unsplash.com/photo-1706864685919-abccadda8d0e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHxfHxidXJndW5keSUyMGtuaXQlMjB3b29sJTIwdGV4dHVyZXxlbnwwfHx8fDE3OTA4ODEyMDR8MA&ixlib=rb-4.1.0&q=85",
-      "description": "Hand-knitting process in dark burgundy yarn on needles, clearly highlighting individual V-stitch knitted rows and wool craftsmanship."
+    "brand_assets": {
+      "logo": "Concentric circles SVG logo mark (strictly unchanged)",
+      "copy_and_content": "All narrative copy, titles, labels, and photography remain exactly unchanged",
+      "interactive_flows": "Form UX (4-step conversational sequence) and EXPLORE→ reveal logic remain completely intact"
     }
   },
-  "instructions_to_main_agent": "Use these exact Unsplash image URLs for the Wool & Whispers case-study page. Ensure every visual asset clearly emphasizes knitted textures, loop stitches, yarn strands, and cashmere drapes instead of flat woven fabrics.",
-  "GENERAL_UI_UX_DESIGN_GUIDELINES": "Include data-testid on all interactive elements. Ensure high contrast against #24070A dark moody background using cream text (#FDFBF7)."
+  "decorative_family_spec": [
+    {
+      "id": "playbill-double-rule",
+      "name": "The Playbill Double Rule & Filigree Bar",
+      "shape_description": "A classic theatre-programme horizontal divider composed of a thick 2px outer rule paired with a delicate 0.5px inner rule, separated by 3px of negative space. Features a central geometric Deco diamond ornament (6px x 6px rotated square).",
+      "stroke_widths": "Outer rule: 2px solid; Inner rule: 0.5px solid; Diamond: 1px stroke",
+      "color_hex_mapping": {
+        "light_backgrounds": "#C5A059 (Gold) primary, #5C131D (Wine) accent",
+        "dark_backgrounds": "#E2C382 (Goldlight) primary, #7A1C26 (Velvet) accent"
+      },
+      "usage_rules": {
+        "allowed_locations": "Header boundaries, section transitions, and top/bottom borders of major editorial statements.",
+        "prohibited_locations": "Never use around buttons, inside dense data rows, or nested inside small inline tags."
+      }
+    },
+    {
+      "id": "ticket-stub-notches",
+      "name": "Vintage Ticket Stub Perforation & Corner Cutouts",
+      "shape_description": "Semi-circular corner notches (radius 8px) with a subtle dashed perforation line (1px dash, 3px gap) crossing horizontally or vertically across the card boundary to evoke a vintage theater admission stub.",
+      "stroke_widths": "Perforation line: 1px dashed; Border stroke: 1px solid",
+      "color_hex_mapping": {
+        "cream_cards": "#C5A059 (Gold) dashed line; border #3B0C11/15",
+        "dark_cards": "#E2C382/30 dashed line; border #E2C382/20"
+      },
+      "usage_rules": {
+        "allowed_locations": "Vibe Studies concept cards, Act/Scene metadata badges, and case study key take-away modules.",
+        "prohibited_locations": "Do NOT apply to primary form inputs, navbar, or body text blocks."
+      }
+    },
+    {
+      "id": "stepped-deco-frame",
+      "name": "Stepped Geometric Art Deco Corner Frames",
+      "shape_description": "An asymmetrical framing device with stepped 45-degree notched top-left and bottom-right corners (12px inset steps) and 1px inset accent lines running parallel to the border.",
+      "stroke_widths": "Main frame: 1px solid; Inset accent line: 0.5px solid at 4px distance",
+      "color_hex_mapping": {
+        "accent": "#C5A059 (Gold) or #E2C382 (Goldlight)",
+        "contrast_fill": "Transparent or low-opacity tint (#24070A/4)"
+      },
+      "usage_rules": {
+        "allowed_locations": "Hero portrait frame, Virginia portrait frame, featured case study thumbnail wrappers, and callout quotes.",
+        "prohibited_locations": "Never repeat more than twice on a single viewport screen to avoid visual clutter."
+      }
+    },
+    {
+      "id": "specimen-curio-label",
+      "name": "Cabinet Specimen Index Badge & Brass Tack",
+      "shape_description": "A compact rectangular label styled like an antique museum specimen tag (1px border, subtle contrast fill, small uppercase tracking 0.25em, with a tiny 4px gold metallic circle 'brass pin' at top center).",
+      "stroke_widths": "Border: 1px solid; Brass tack: solid 4px circle with light gradient",
+      "color_hex_mapping": {
+        "tag_bg": "#F4EFE6 (Creammute) on dark themes; #1A100C (Espresso) on light themes",
+        "tag_text": "#24070A (Ink) or #E2C382 (Goldlight)",
+        "pin_color": "#C5A059 (Gold)"
+      },
+      "usage_rules": {
+        "allowed_locations": "Section numbers (e.g., [ SPECIMEN NO. 01 ]), category tags in How I See, and case study metric callouts.",
+        "prohibited_locations": "Do not use as interactive buttons or navigational links."
+      }
+    },
+    {
+      "id": "deco-sunburst-divider",
+      "name": "Deco Radiating Rays / Micro Sunburst Accent",
+      "shape_description": "A minimalist 5-ray fan ornament extending upward or downward from a horizontal line, creating an authentic 1920s editorial chapter break.",
+      "stroke_widths": "Ray strokes: 1px tapering line",
+      "color_hex_mapping": {
+        "stroke": "#C5A059 (Gold) on light background; #E2C382 (Goldlight) on dark background"
+      },
+      "usage_rules": {
+        "allowed_locations": "Centred above major section section titles (e.g., 'The Question', 'Vibe Studies') and footer signature.",
+        "prohibited_locations": "Do not use inline inside body text or in list items."
+      }
+    }
+  ],
+  "section_recomposition_proposals": {
+    "navbar": {
+      "section_name": "Fixed Pill Navbar",
+      "current_issue": "Standard floating pill that looks like a stock Tailwind/Shadcn floating header.",
+      "proposed_composition": "Reframe as a floating 'Theatre Box Pass'. Retain the compact pill silhouette but elevate with a subtle double-stroke gold/creammute border, vintage ticket-stub notched end caps, and soft background blur (glassmorphism in #24070A/85). The concentric circles logo is framed with a faint gold hairline ring, and nav links adopt high-character uppercase tracking with a subtle gold underline reveal on hover.",
+      "mobile_responsiveness": "Collapses seamlessly into a clean, full-screen theatrical curtain drawer with gold rule dividers between nav links."
+    },
+    "hero": {
+      "section_name": "Hero ('Act I')",
+      "current_issue": "Symmetrical layout with predictable headline and portrait placement that feels template-driven.",
+      "proposed_composition": "Transform into an asymmetrical playbill title curtain. Left column features an oversized Limelight title ('The Vibe Curator') framed by Playbill double rules and a top 'PROLOGUE / ACT I' specimen label. The portrait image on the right is offset in a Stepped Geometric Frame with a physical layer stacking effect—the 'Act I' glass card floats over the portrait corner like a ticket overlay with gold leaf corner clips and goldlight typography.",
+      "mobile_responsiveness": "Stacks vertically: Playbill header -> Portrait with stepped frame -> Floating Act I badge -> Narrative copy."
+    },
+    "marquee": {
+      "section_name": "Italic Sector Marquee",
+      "current_issue": "Generic marquee ticker floating without structural context.",
+      "proposed_composition": "Recompose as a 'Kinetic Playbill Ribbon'. Bound the marquee between top and bottom 1px Playbill double rules with gold filigree diamond joints. Text uses rich italic serif typography with velvet/gold dot separators, drifting smoothly across an espresso/burgundy background band.",
+      "mobile_responsiveness": "Adjust speed slightly for smooth 60fps mobile scrolling with touch-pause option."
+    },
+    "the_question": {
+      "section_name": "The Question (Cream Section)",
+      "current_issue": "Repetitive, uniform stacked list of question rows with predictable spacing.",
+      "proposed_composition": "Format like an antique theatrical program Q&A sheet. Introduce asymmetric row layouts: odd rows feature left-aligned bold editorial numerals in gold frames; even rows are slightly indented with subtle ticket-stub background panels in #F4EFE6. Top heading is centered under a Deco Sunburst Divider motif.",
+      "mobile_responsiveness": "Uniform left alignment on mobile with left-side gold vertical hairline rule anchoring the numbered questions."
+    },
+    "what_i_do": {
+      "section_name": "What I Actually Do (Burgundy Section)",
+      "current_issue": "Six uniform dimension rows (SPACE..MEMORY) that feel like a standard grid list.",
+      "proposed_composition": "Reconstruct into a 2-column editorial 'Curio Index'. The left column features a sticky 3D cabinet header with the Limelight title and RETURN pull quote framed in a velvet shadow card. The right column displays the 6 dimension rows as interactive specimen panels with brass pin indicators and gold hairline dividers.",
+      "mobile_responsiveness": "Sticky column unpins into an editorial header block followed by full-width specimen cards."
+    },
+    "how_i_work": {
+      "section_name": "How I Work (Creammute Section)",
+      "current_issue": "Predictable 3-column service grid + horizontal journey line.",
+      "proposed_composition": "Recompose into a sequential 3-act theatrical production roadmap. Each service (AUDIT → BLUEPRINT → DESIGN) is framed as 'SCENE 01', 'SCENE 02', and 'SCENE 03' using Ticket Stub cards with perforated edges. The EXPLORE→ interaction reveals the burgundy deliverables panel as an unfolding stage curtain drawer with gold filigree borders.",
+      "mobile_responsiveness": "Vertical stage layout with a connecting gold dashed journey thread down the left margin."
+    },
+    "how_do_you_know": {
+      "section_name": "How Do You Know (Espresso Section)",
+      "current_issue": "Rigid 2x2 evidence grid with repeating card structures.",
+      "proposed_composition": "Transform into a staggered 'Gallery of Evidence'. The 4 evidence items alternate between wide editorial callouts and narrow specimen cards with stepped corners and velvet/gold accents. The closing quote is housed in an oversized double-ruled parchment block with gold leaf quotes.",
+      "mobile_responsiveness": "1-column staggered feed with alternating border accents to preserve dynamic rhythm."
+    },
+    "vibe_studies": {
+      "section_name": "Vibe Studies (Cream Section)",
+      "current_issue": "Two identical concept cards with standard preview layout.",
+      "proposed_composition": "Format as two contrasting 'Case Portfolio Portals'. Case Study 01 and Case Study 02 are presented with asymmetrical 70/30 grid splits: Card 01 features a landscape editorial frame with ticket-stub perforations; Card 02 uses a tall portrait frame with brass pin labels and overlapping gold title ribbons.",
+      "mobile_responsiveness": "Full-width editorial cards with stacked portrait thumbnails and prominent gold link CTAs."
+    },
+    "how_i_see": {
+      "section_name": "How I See (Ink Section)",
+      "current_issue": "Flat dark text section with uniform tag cloud and pull quote.",
+      "proposed_composition": "Recompose as a dramatic 'Archival Manifesto'. Dark ink background (#24070A) enriched with subtle gold foil line accents. Detail tags are rendered as curio specimen labels (#F4EFE6 tag fills with #24070A text and gold pins). The pull quote is highlighted with an oversized gold Limelight quotation mark and double playbill rules.",
+      "mobile_responsiveness": "Centered manifesto text with horizontally wrapped specimen tags and generous padding."
+    },
+    "virginia_section": {
+      "section_name": "Virginia Section (Creammute Section)",
+      "current_issue": "Standard author profile: portrait on left, text block on right.",
+      "proposed_composition": "Reimagine as an intimate 'Curator's Personal Letter & Cabinet Specimen'. The portrait is framed in a Stepped Geometric Frame with a rotated vintage stamp accent in the top corner. The personal letter text is styled on an parchment paper card (#FDFBF7) with a simulated wax seal / gold monogram motif and editorial signature line.",
+      "mobile_responsiveness": "Portrait centered with stepped frame -> Personal letter parchment block underneath."
+    },
+    "contact": {
+      "section_name": "Contact Section (Ink Section)",
+      "current_issue": "Generic multi-step form container over dark background.",
+      "proposed_composition": "Design as an official 'Audience Commutation & Theatre Box Office Request'. The 4-step conversational form is encased in a velvet/gold playbill frame with brass corner brackets. Step numbers are displayed as 'ACT IV - SCENE 01' specimen tags. Interactive selection options feature gold-bordered ticket stub pills that illuminate in goldlight upon selection.",
+      "mobile_responsiveness": "Full-bleed interactive form container with clear high-contrast step indicators and large touch-friendly selection pills."
+    },
+    "footer": {
+      "section_name": "Footer",
+      "current_issue": "Standard small links footer at bottom of page.",
+      "proposed_composition": "Frame as 'The Final Curtain & Archival Colophon'. Features a central Deco Sunburst Divider above the concentric circles logo mark. Navigation links are arranged in an elegant editorial column format with small playbill rules and copyright framed in vintage specimen tag style.",
+      "mobile_responsiveness": "Centered vertical colophon with generous spacing and distinct tap targets."
+    },
+    "case_study_block_system": {
+      "section_name": "Case Study Block System (Dynamic Typed Blocks)",
+      "current_issue": "Repetitive modular blocks (hero, statement, principles, image break, features list, senses grid, sequence, vision, flow, modules, impact board, opportunities, next concept, CTA) that can feel monotonous across case studies.",
+      "proposed_composition": "Inject thematic variety using 4 specialized editorial templates across the block types:\n1. Archival Specimen Blocks (Statement, Principles, Modules): Framed with dashed ticket perforations, gold specimen numbers, and corner notch cutouts.\n2. Visual Intermission Blocks (Hero, Image Break, Vision): Full-bleed and offset image containers featuring Stepped Geometric Frames and brass corner tacks.\n3. Sensory & Sequence Matrices (Senses Grid, Sequence, Flow): Reconstructed as 1920s Art Deco ledger tables with alternate row shading (#F4EFE6 / #FDFBF7) and gold hairline rules.\n4. Impact & Opportunity Boards (Impact Board, Opportunities, Next Concept, CTA): Framed as dramatic dark-velvet playbill callout cards with oversized Limelight key metrics.",
+      "mobile_responsiveness": "All grid matrices (senses, modules, sequence) collapse gracefully into single-column editorial cards with vertical gold hairline guides."
+    }
+  },
+  "motion_and_interaction_guidance": {
+    "principles": "Motion must feel like physical stage mechanics—smooth, weighted, deliberate, and theatrical, never floaty or generic.",
+    "retained_interactions": [
+      "EXPLORE→ reveal of burgundy deliverables panel in How I Work",
+      "Desktop parallax on hero portrait and imagery",
+      "Masked line reveal on Limelight headlines",
+      "Form step progression animations"
+    ],
+    "subtle_refinements": [
+      "Hover transitions on cards and buttons use custom cubic-bezier timing (0.25, 1, 0.5, 1) for a silky, weighted stage-curtain lift.",
+      "Specimen labels and ticket stubs feature micro 1-degree rotation on hover to simulate physical ephemera interaction.",
+      "Ensure all key interactive elements have explicit data-testid attributes for automated verification."
+    ]
+  },
+  "risks_and_mitigation": {
+    "risk_1_visual_clutter": {
+      "risk": "Overusing Art Deco rules and specimen tags could make the page feel busy or chaotic.",
+      "mitigation": "Strictly enforce the Decorative Family rules: max 2 decorative devices per viewport screen. Maintain generous negative space (p-8 to p-20 scale)."
+    },
+    "risk_2_mobile_readability": {
+      "risk": "Complex stepped frames or multi-column ticket layouts might compromise legibility on small screens.",
+      "mitigation": "All stepped frames collapse to simplified clean 1px borders with corner notches on mobile (<768px). Font sizes strictly adhere to mobile hierarchy caps."
+    },
+    "risk_3_contrast_compliance": {
+      "risk": "Gold (#C5A059) text on cream backgrounds can suffer from poor contrast.",
+      "mitigation": "Use Gold (#C5A059) strictly for decorative lines, frame strokes, and accents. All body text on light backgrounds stays in high-contrast Ink (#24070A) or Wine (#5C131D)."
+    }
+  },
+  "general_ui_ux_and_codebase_rules": {
+    "tech_stack": "React.js (.js / .jsx), Tailwind CSS, Shadcn UI primitives, Framer Motion",
+    "test_id_policy": "All key interactive elements, buttons, inputs, links, and cards MUST include data-testid attributes in kebab-case format.",
+    "file_structure_note": "Project uses standard React JavaScript (.js / .jsx) components under /frontend/src/components/ and pages under /frontend/src/pages/."
+  }
 }
