@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Reveal, Eyebrow, GoldRule, EASE } from "./Reveal";
+import { SceneTag } from "./deco";
 import { scrollToId } from "../lib/scroll";
 
 const SERVICES = [
@@ -89,8 +90,9 @@ const ServiceCard = ({ s, open, onToggle, index }) => (
   <Reveal delay={0.08 * index}>
     <div
       data-testid={`service-${s.id}`}
-      className="group border-t border-ink/15 py-12 sm:py-16"
+      className="group ticket-notch relative bg-cream border border-ink/15 px-6 sm:px-12 py-12 sm:py-14 shadow-[0_20px_50px_rgba(36,7,10,0.08)] hover:shadow-[0_30px_70px_rgba(36,7,10,0.16)] transition-shadow duration-700"
     >
+      <span className="absolute left-3 top-8 bottom-8 border-l border-dashed border-ink/20" aria-hidden="true" />
       <div className="grid md:grid-cols-[110px_1fr] gap-6 md:gap-12">
         <div className="flex md:flex-col items-baseline md:items-start gap-4">
           <span className="font-serif italic text-5xl sm:text-6xl text-ink/20 group-hover:text-wine/40 transition-colors duration-700">
@@ -102,7 +104,8 @@ const ServiceCard = ({ s, open, onToggle, index }) => (
         </div>
 
         <div>
-          <h3 className="font-display uppercase text-2xl sm:text-4xl tracking-wide text-ink group-hover:text-wine transition-colors duration-700">
+          <SceneTag>Scene {s.step}</SceneTag>
+          <h3 className="mt-4 font-display uppercase text-2xl sm:text-4xl tracking-wide text-ink group-hover:text-wine transition-colors duration-700">
             {s.name}
           </h3>
           <p className="mt-3 font-serif italic text-xl sm:text-2xl text-wine/80">
@@ -249,7 +252,7 @@ export const HowIWork = () => {
           </div>
         </Reveal>
 
-        <div className="mt-16">
+        <div className="mt-16 space-y-10">
           {SERVICES.map((s, i) => (
             <ServiceCard
               key={s.id}
@@ -262,7 +265,7 @@ export const HowIWork = () => {
         </div>
 
         <Reveal delay={0.1}>
-          <div data-testid="services-soft-cta" className="border-t border-ink/15 pt-16 mt-4 text-center">
+          <div data-testid="services-soft-cta" className="border-t border-ink/15 pt-16 mt-16 text-center">
             <p className="font-serif italic font-light text-2xl sm:text-4xl text-ink">
               Not sure where to start?
             </p>

@@ -1,6 +1,12 @@
 import { Link } from "react-router-dom";
 import { Reveal, Eyebrow } from "./Reveal";
+import { Specimen } from "./deco";
 import { CONCEPTS } from "../data/concepts";
+
+const LAYOUTS = [
+  { span: "lg:col-span-7", imgH: "h-[300px] sm:h-[400px]", offset: "" },
+  { span: "lg:col-span-5", imgH: "h-[340px] sm:h-[480px]", offset: "lg:mt-28" },
+];
 
 export const VibeStudies = () => (
   <section
@@ -24,28 +30,27 @@ export const VibeStudies = () => (
         </p>
       </Reveal>
 
-      <div className="mt-20 grid lg:grid-cols-2 gap-10">
+      <div className="mt-20 grid lg:grid-cols-12 gap-10 items-start">
         {CONCEPTS.map((c, i) => (
-          <Reveal key={c.slug} delay={0.1 * i} className="h-full">
+          <Reveal key={c.slug} delay={0.1 * i} className={`${LAYOUTS[i].span} ${LAYOUTS[i].offset} h-full`}>
             <Link
               data-testid={`concept-card-${c.slug}`}
               to={`/concepts/${c.slug}`}
               data-cursor
-              className="group flex flex-col h-full rounded-[1.75rem] border border-ink/10 bg-creammute overflow-hidden shadow-[0_25px_60px_rgba(36,7,10,0.12)] hover:shadow-[0_35px_80px_rgba(36,7,10,0.22)] transition-shadow duration-700"
+              className="group ticket-notch relative flex flex-col h-full border border-ink/15 bg-creammute overflow-hidden shadow-[0_25px_60px_rgba(36,7,10,0.12)] hover:shadow-[0_35px_80px_rgba(36,7,10,0.22)] hover:-rotate-[0.6deg] transition-all duration-700"
             >
               <div className="overflow-hidden">
                 <img
                   src={c.cardImage}
                   alt={c.title}
-                  className="w-full h-[280px] sm:h-[360px] object-cover transition-transform duration-[1400ms] ease-out group-hover:scale-105"
+                  className={`w-full ${LAYOUTS[i].imgH} object-cover transition-transform duration-[1400ms] ease-out group-hover:scale-105`}
                 />
               </div>
+              <div className="border-t border-dashed border-ink/25 mx-6" />
               <div className="p-8 sm:p-12 flex flex-col flex-1">
-                <div className="flex items-center gap-4">
+                <div className="flex items-center gap-4 flex-wrap">
                   <span className="font-serif italic text-3xl text-wine/30">{c.number}</span>
-                  <p className="font-sans text-[10px] uppercase tracking-[0.28em] text-wine/70">
-                    {c.label}
-                  </p>
+                  <Specimen dark>{c.label}</Specimen>
                 </div>
                 <h3 className="mt-6 font-display uppercase text-2xl sm:text-4xl tracking-wide text-ink group-hover:text-wine transition-colors duration-700">
                   {c.title}

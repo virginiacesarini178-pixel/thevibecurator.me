@@ -156,11 +156,15 @@ export const Contact = () => {
                 exit={{ opacity: 0, y: -30 }}
                 transition={{ duration: 0.8, ease: EASE }}
                 data-testid="conversational-form"
-                className="mt-14 max-w-2xl mx-auto backdrop-blur-xl bg-burgundy/60 border border-goldlight/15 rounded-[2rem] p-8 sm:p-14 shadow-2xl"
+                className="mt-14 max-w-2xl mx-auto relative backdrop-blur-xl bg-burgundy/60 border border-goldlight/15 rounded-[2rem] p-8 sm:p-14 shadow-2xl"
               >
+                <span className="absolute top-4 left-4 w-5 h-5 border-t-2 border-l-2 border-gold/70" aria-hidden="true" />
+                <span className="absolute top-4 right-4 w-5 h-5 border-t-2 border-r-2 border-gold/70" aria-hidden="true" />
+                <span className="absolute bottom-4 left-4 w-5 h-5 border-b-2 border-l-2 border-gold/70" aria-hidden="true" />
+                <span className="absolute bottom-4 right-4 w-5 h-5 border-b-2 border-r-2 border-gold/70" aria-hidden="true" />
                 <div className="flex items-center justify-between mb-12">
                   <span className="font-sans text-[10px] uppercase tracking-[0.3em] text-gold/70">
-                    {String(step + 1).padStart(2, "0")} / 04
+                    Scene {String(step + 1).padStart(2, "0")} / 04
                   </span>
                   <div className="flex gap-2">
                     {[0, 1, 2, 3].map((i) => (

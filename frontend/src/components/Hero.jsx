@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { MaskedLine } from "./Reveal";
+import { DecoFrame, PlaybillRule } from "./deco";
 import { scrollToId } from "../lib/scroll";
 
 export const Hero = () => {
@@ -33,6 +34,9 @@ export const Hero = () => {
 
       <div className="relative z-10 w-full max-w-7xl mx-auto px-6 sm:px-10 pt-32 pb-20 grid lg:grid-cols-[1.25fr_1fr] gap-16 items-center">
         <motion.div style={{ opacity: fade }}>
+          <MaskedLine delay={0.12}>
+            <PlaybillRule className="mb-8 max-w-[220px]" />
+          </MaskedLine>
           <MaskedLine delay={0.2}>
             <p
               data-testid="hero-descriptor"
@@ -99,7 +103,7 @@ export const Hero = () => {
           className="relative mt-12 mb-8 lg:mt-0 lg:mb-0"
         >
           <div className="hero-portrait-in relative">
-          <div className="rounded-[2rem] border border-gold/20 overflow-hidden shadow-[0_30px_80px_rgba(0,0,0,0.6)]">
+          <DecoFrame className="shadow-[0_30px_80px_rgba(0,0,0,0.6)]">
             <img
               src="/images/hero-portrait.webp"
               fetchPriority="high"
@@ -107,8 +111,10 @@ export const Hero = () => {
               alt="Virginia Cesarini, The Vibe Curator"
               className="w-full h-[380px] sm:h-[480px] lg:h-[560px] object-cover object-[center_20%]"
             />
-          </div>
-          <div className="absolute -bottom-6 left-4 lg:-left-6 backdrop-blur-xl bg-burgundy/80 border border-goldlight/15 rounded-2xl px-6 py-4 shadow-2xl">
+          </DecoFrame>
+          <div className="absolute -bottom-6 left-4 lg:-left-6 backdrop-blur-xl bg-burgundy/80 border border-goldlight/15 px-6 py-4 shadow-2xl">
+            <span className="absolute top-0 left-0 w-3 h-3 border-t-2 border-l-2 border-gold/80" aria-hidden="true" />
+            <span className="absolute bottom-0 right-0 w-3 h-3 border-b-2 border-r-2 border-gold/80" aria-hidden="true" />
             <p className="font-sans text-[10px] uppercase tracking-[0.3em] text-gold/80">
               Act I
             </p>

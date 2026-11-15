@@ -1,4 +1,5 @@
 import { Reveal, Eyebrow } from "./Reveal";
+import { Sunburst } from "./deco";
 
 const QUESTIONS = [
   "What do people notice?",
@@ -16,7 +17,8 @@ export const TheQuestion = () => (
     className="relative bg-cream text-ink py-28 sm:py-40"
   >
     <div className="max-w-7xl mx-auto px-6 sm:px-10">
-      <Reveal>
+      <Reveal className="flex flex-col items-center">
+        <Sunburst className="w-16 text-wine/50 mb-6" />
         <Eyebrow dark>The Question</Eyebrow>
       </Reveal>
 
@@ -41,9 +43,13 @@ export const TheQuestion = () => (
             <div
               data-testid={`question-${i + 1}`}
               data-cursor
-              className="group border-t border-ink/15 py-8 sm:py-10 flex items-baseline gap-6"
+              className={`group py-8 sm:py-10 flex items-baseline gap-6 ${
+                i % 2 === 1
+                  ? "sm:ml-14 bg-creammute/70 border border-ink/10 px-6 sm:px-8"
+                  : "border-t border-ink/15"
+              }`}
             >
-              <span className="font-sans text-xs tracking-[0.25em] text-wine/50 group-hover:text-wine transition-colors duration-500">
+              <span className="shrink-0 w-9 h-9 flex items-center justify-center border border-wine/40 font-sans text-xs tracking-[0.15em] text-wine/70 group-hover:bg-wine group-hover:text-cream transition-colors duration-500">
                 {String(i + 1).padStart(2, "0")}
               </span>
               <p className="font-serif text-2xl sm:text-3xl lg:text-4xl text-ink/85 group-hover:text-wine group-hover:translate-x-2 transition-all duration-700">

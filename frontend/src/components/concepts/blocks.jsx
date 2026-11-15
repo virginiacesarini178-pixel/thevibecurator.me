@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { Reveal, Eyebrow } from "../Reveal";
+import { DecoFrame, Sunburst, PlaybillRule } from "../deco";
 
 export const Article = ({ eyebrow, heading, paragraphs, subsections, rhythmTitle, rhythm, outro }) => (
   <section className="bg-ink py-24 sm:py-36">
@@ -140,13 +141,16 @@ export const CaseHero = ({ concept }) => (
         )}
       </Reveal>
       <Reveal delay={0.15} className="mt-16">
-        <div className="rounded-[2rem] border border-gold/20 overflow-hidden shadow-[0_30px_80px_rgba(0,0,0,0.55)]">
+        <DecoFrame className="shadow-[0_30px_80px_rgba(0,0,0,0.55)]">
           <img
             src={concept.hero.image}
             alt={concept.hero.imageAlt}
             className="w-full h-[320px] sm:h-[540px] object-cover"
           />
-        </div>
+        </DecoFrame>
+      </Reveal>
+      <Reveal delay={0.2}>
+        <PlaybillRule className="mt-14 max-w-md" />
       </Reveal>
     </div>
   </header>
@@ -155,9 +159,12 @@ export const CaseHero = ({ concept }) => (
 export const Statement = ({ eyebrow, text, body, note }) => (
   <section className="bg-burgundy py-28 sm:py-36">
     <div className="max-w-4xl mx-auto px-6 sm:px-10 text-center">
+      <Reveal className="flex justify-center">
+        <Sunburst className="w-14 text-gold/60" />
+      </Reveal>
       {eyebrow && (
         <Reveal>
-          <Eyebrow>{eyebrow}</Eyebrow>
+          <Eyebrow className="mt-6">{eyebrow}</Eyebrow>
         </Reveal>
       )}
       {text && (
@@ -215,16 +222,15 @@ export const ImageBreak = ({ src, alt, caption }) => (
   <section className="bg-burgundy py-16 sm:py-24">
     <div className="max-w-6xl mx-auto px-6 sm:px-10">
       <Reveal>
-        <div
-          data-cursor
-          className="group rounded-[2rem] border border-gold/20 overflow-hidden shadow-[0_30px_80px_rgba(0,0,0,0.5)]"
-        >
-          <img
-            src={src}
-            alt={alt}
-            className="w-full h-[300px] sm:h-[500px] object-cover transition-transform duration-[1600ms] ease-out group-hover:scale-105"
-          />
-        </div>
+        <DecoFrame className="group shadow-[0_30px_80px_rgba(0,0,0,0.5)]">
+          <div data-cursor className="overflow-hidden">
+            <img
+              src={src}
+              alt={alt}
+              className="w-full h-[300px] sm:h-[500px] object-cover transition-transform duration-[1600ms] ease-out group-hover:scale-105"
+            />
+          </div>
+        </DecoFrame>
         {caption && (
           <p className="mt-5 text-center font-sans text-[11px] uppercase tracking-[0.3em] text-cream/40">
             {caption}
@@ -293,7 +299,9 @@ export const Senses = ({ eyebrow, heading, items }) => (
             <div
               data-testid={`sense-${s.name.toLowerCase()}`}
               data-cursor
-              className="group relative h-full bg-espresso p-8 sm:p-10 overflow-hidden hover:bg-burgundy/70 transition-colors duration-700"
+              className={`group relative h-full p-8 sm:p-10 overflow-hidden hover:bg-burgundy/70 transition-colors duration-700 ${
+                i % 2 === 0 ? "bg-espresso" : "bg-ink/60"
+              }`}
             >
               {s.image && (
                 <img
@@ -333,7 +341,7 @@ export const Sequence = ({ eyebrow, heading, steps, closing }) => (
         {steps.map((s, i) => (
           <Reveal key={s.title} delay={0.07 * i}>
             <div data-testid={`sequence-step-${i + 1}`} className="relative flex gap-7 sm:gap-10 pb-16 sm:pb-20 last:pb-0">
-              <span className="relative z-10 flex-shrink-0 w-11 h-11 sm:w-14 sm:h-14 rounded-full border border-gold/40 bg-ink flex items-center justify-center font-serif italic text-lg sm:text-xl text-gold">
+              <span className="relative z-10 flex-shrink-0 w-11 h-11 sm:w-14 sm:h-14 border border-gold/40 bg-ink flex items-center justify-center font-serif italic text-lg sm:text-xl text-gold shadow-[inset_0_0_0_3px_rgba(36,7,10,1),inset_0_0_0_4px_rgba(197,160,89,0.35)]">
                 {i + 1}
               </span>
               <div className="pt-2">
@@ -630,7 +638,7 @@ export const NextConcept = ({ next }) => (
               Explore concept →
             </p>
           </div>
-          <div className="rounded-[1.5rem] border border-gold/20 overflow-hidden shadow-[0_25px_60px_rgba(0,0,0,0.5)]">
+          <div className="ticket-notch border border-gold/20 overflow-hidden shadow-[0_25px_60px_rgba(0,0,0,0.5)]">
             <img
               src={next.cardImage}
               alt={next.title}
@@ -645,8 +653,11 @@ export const NextConcept = ({ next }) => (
 
 export const ConceptCTA = () => (  <section className="bg-burgundy py-24 sm:py-32">
     <div className="max-w-3xl mx-auto px-6 sm:px-10 text-center">
+      <Reveal className="flex justify-center">
+        <Sunburst className="w-14 text-gold/60" />
+      </Reveal>
       <Reveal>
-        <h2 className="font-display uppercase text-3xl sm:text-5xl tracking-wide text-cream leading-tight">
+        <h2 className="mt-8 font-display uppercase text-3xl sm:text-5xl tracking-wide text-cream leading-tight">
           Bring me something <span className="text-gold">you’re building</span>.
         </h2>
       </Reveal>

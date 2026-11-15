@@ -104,6 +104,39 @@
 
 img { user-select: none; }
 
+/* Art Deco decorative family */
+.deco-frame {
+    --step: 16px;
+    --step2: 8px;
+    padding: 1.5px;
+    background: linear-gradient(150deg, rgba(197, 160, 89, 0.9), rgba(197, 160, 89, 0.22) 45%, rgba(226, 195, 130, 0.85));
+    clip-path: polygon(var(--step) 0, 100% 0, 100% calc(100% - var(--step)), calc(100% - var(--step2)) calc(100% - var(--step)), calc(100% - var(--step2)) calc(100% - var(--step2)), calc(100% - var(--step)) calc(100% - var(--step2)), calc(100% - var(--step)) 100%, 0 100%, 0 var(--step), var(--step2) var(--step), var(--step2) var(--step2), var(--step) var(--step2));
+}
+.deco-frame-fill {
+    height: 100%;
+    clip-path: polygon(var(--step) 0, 100% 0, 100% calc(100% - var(--step)), calc(100% - var(--step2)) calc(100% - var(--step)), calc(100% - var(--step2)) calc(100% - var(--step2)), calc(100% - var(--step)) calc(100% - var(--step2)), calc(100% - var(--step)) 100%, 0 100%, 0 var(--step), var(--step2) var(--step), var(--step2) var(--step2), var(--step) var(--step2));
+}
+@media (max-width: 767px) {
+    .deco-frame {
+        clip-path: none;
+        padding: 0;
+        background: none;
+        border: 1px solid rgba(197, 160, 89, 0.4);
+    }
+    .deco-frame-fill { clip-path: none; height: 100%; }
+}
+
+/* Vintage ticket-stub notches */
+.ticket-notch {
+    --notch: 9px;
+    -webkit-mask:
+        radial-gradient(circle var(--notch) at 0 64%, transparent 96%, #000) left / 51% 100% no-repeat,
+        radial-gradient(circle var(--notch) at 100% 64%, transparent 96%, #000) right / 51% 100% no-repeat;
+    mask:
+        radial-gradient(circle var(--notch) at 0 64%, transparent 96%, #000) left / 51% 100% no-repeat,
+        radial-gradient(circle var(--notch) at 100% 64%, transparent 96%, #000) right / 51% 100% no-repeat;
+}
+
 /* Hero portrait entrance — pure CSS so the final state is held by the
    browser (fill-mode: both) with no JS hand-off frame at the end. */
 @keyframes hero-portrait-in {
