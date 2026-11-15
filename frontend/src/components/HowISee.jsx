@@ -1,5 +1,4 @@
 import { Reveal, Eyebrow } from "./Reveal";
-import { Specimen, PlaybillRule } from "./deco";
 
 const DETAILS = [
   "The moment someone enters a space",
@@ -30,11 +29,16 @@ export const HowISee = () => (
       </Reveal>
 
       <Reveal delay={0.18}>
-        <div className="mt-16 flex flex-wrap gap-4 max-w-3xl">
+        <div className="mt-16 max-w-3xl grid sm:grid-cols-2 gap-x-14">
           {DETAILS.map((d, i) => (
-            <span key={d} data-testid={`detail-tag-${i + 1}`} data-cursor className="inline-block hover:-rotate-1 transition-transform duration-500">
-              <Specimen>{d}</Specimen>
-            </span>
+            <p
+              key={d}
+              data-testid={`detail-tag-${i + 1}`}
+              data-cursor
+              className="border-t border-goldlight/10 py-4 font-serif font-light text-lg sm:text-xl text-cream/60 hover:text-goldlight transition-colors duration-500"
+            >
+              {d}
+            </p>
           ))}
         </div>
       </Reveal>
@@ -42,18 +46,13 @@ export const HowISee = () => (
       <Reveal delay={0.2}>
         <blockquote
           data-testid="how-i-see-quote"
-          className="relative mt-28 max-w-3xl"
+          className="mt-24 max-w-3xl border-l-2 border-gold/50 pl-8 sm:pl-12"
         >
-          <span className="absolute -top-14 -left-2 sm:-left-8 font-display text-[7rem] leading-none text-gold/20 select-none">
-            “
-          </span>
-          <PlaybillRule className="mb-10" />
           <p className="font-serif font-light text-2xl sm:text-4xl text-cream/90 leading-relaxed">
             “I don’t believe every brand needs more ‘experience’. Sometimes it
             needs more intention. Sometimes less. Sometimes the most
             interesting experience is already hiding inside the brand.”
           </p>
-          <PlaybillRule className="mt-10" />
         </blockquote>
       </Reveal>
     </div>

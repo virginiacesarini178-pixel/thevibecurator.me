@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { Reveal, Eyebrow } from "../Reveal";
-import { DecoFrame, Sunburst, PlaybillRule, FanCorner } from "../deco";
+import { DecoFrame } from "../deco";
 
 export const Article = ({ eyebrow, heading, paragraphs, subsections, rhythmTitle, rhythm, outro }) => (
   <section className="bg-ink py-24 sm:py-36">
@@ -149,9 +149,6 @@ export const CaseHero = ({ concept }) => (
           />
         </DecoFrame>
       </Reveal>
-      <Reveal delay={0.2}>
-        <PlaybillRule className="mt-14 max-w-md" />
-      </Reveal>
     </div>
   </header>
 );
@@ -159,12 +156,9 @@ export const CaseHero = ({ concept }) => (
 export const Statement = ({ eyebrow, text, body, note }) => (
   <section className="bg-burgundy py-28 sm:py-36">
     <div className="max-w-4xl mx-auto px-6 sm:px-10 text-center">
-      <Reveal className="flex justify-center">
-        <Sunburst className="w-14 text-gold/60" />
-      </Reveal>
       {eyebrow && (
         <Reveal>
-          <Eyebrow className="mt-6">{eyebrow}</Eyebrow>
+          <Eyebrow>{eyebrow}</Eyebrow>
         </Reveal>
       )}
       {text && (
@@ -303,7 +297,6 @@ export const Senses = ({ eyebrow, heading, items }) => (
                 i % 2 === 0 ? "bg-espresso" : "bg-ink/60"
               }`}
             >
-              <FanCorner className="absolute top-0 right-0 w-10 h-10 text-gold/30 pointer-events-none" />
               {s.image && (
                 <img
                   src={s.image}
@@ -643,7 +636,7 @@ export const NextConcept = ({ next }) => (
               Explore concept →
             </p>
           </div>
-          <div className="ticket-notch border border-gold/20 overflow-hidden shadow-[0_25px_60px_rgba(0,0,0,0.5)]">
+          <div className="border border-gold/20 overflow-hidden shadow-[0_25px_60px_rgba(0,0,0,0.5)]">
             <img
               src={next.cardImage}
               alt={next.title}
@@ -658,11 +651,8 @@ export const NextConcept = ({ next }) => (
 
 export const ConceptCTA = () => (  <section className="bg-burgundy py-24 sm:py-32">
     <div className="max-w-3xl mx-auto px-6 sm:px-10 text-center">
-      <Reveal className="flex justify-center">
-        <Sunburst className="w-14 text-gold/60" />
-      </Reveal>
       <Reveal>
-        <h2 className="mt-8 font-display uppercase text-3xl sm:text-5xl tracking-wide text-cream leading-tight">
+        <h2 className="font-display uppercase text-3xl sm:text-5xl tracking-wide text-cream leading-tight">
           Bring me something <span className="text-gold">you’re building</span>.
         </h2>
       </Reveal>

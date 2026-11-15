@@ -1,5 +1,4 @@
 import { Reveal, Eyebrow } from "./Reveal";
-import { Sunburst, BrassCorner } from "./deco";
 
 const LAYERS = [
   {
@@ -57,8 +56,6 @@ export const HowDoYouKnow = () => (
               data-cursor
               className="group relative h-full bg-ink/50 border border-goldlight/15 p-10 sm:p-12 hover:bg-burgundy/60 transition-colors duration-700"
             >
-              <BrassCorner className="top-0 left-0 border-t-2 border-l-2" />
-              <BrassCorner className="bottom-0 right-0 border-b-2 border-r-2" />
               <span className="font-sans text-xs tracking-[0.3em] text-gold/60">
                 {String(i + 1).padStart(2, "0")}
               </span>
@@ -99,9 +96,6 @@ export const HowDoYouKnow = () => (
                 supposed to do, identify the signals that matter, and look for
                 evidence that it is doing it.”
               </p>
-              <div className="flex justify-center mt-10">
-                <Sunburst className="w-14 text-wine/40 rotate-180" />
-              </div>
             </div>
           </div>
         </div>

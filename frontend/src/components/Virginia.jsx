@@ -29,9 +29,6 @@ export const Virginia = () => (
               </div>
             </div>
           </DecoFrame>
-          <div className="mt-6 ml-auto w-20 h-20 rotate-6 border border-dashed border-wine/40 flex items-center justify-center">
-            <span className="font-display text-wine/60 text-lg tracking-widest">VC</span>
-          </div>
         </Reveal>
 
         <div>

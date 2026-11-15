@@ -1,5 +1,4 @@
 import { Reveal, Eyebrow } from "./Reveal";
-import { Sunburst } from "./deco";
 
 const QUESTIONS = [
   "What do people notice?",
@@ -27,7 +26,6 @@ export const TheQuestion = () => (
   >
     <div className="max-w-6xl mx-auto px-6 sm:px-10">
       <Reveal className="flex flex-col items-center">
-        <Sunburst className="w-16 text-wine/50 mb-6" />
         <Eyebrow dark>The Question</Eyebrow>
       </Reveal>
 

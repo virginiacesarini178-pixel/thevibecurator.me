@@ -92,7 +92,7 @@ const ServiceCard = ({ s, open, onToggle, index }) => (
       data-testid={`service-${s.id}`}
       className="group ticket-notch relative bg-cream border border-ink/15 px-6 sm:px-12 py-12 sm:py-14 shadow-[0_20px_50px_rgba(36,7,10,0.08)] hover:shadow-[0_30px_70px_rgba(36,7,10,0.16)] transition-shadow duration-700"
     >
-      <span className="absolute left-3 top-8 bottom-8 border-l border-dashed border-ink/20" aria-hidden="true" />
+      <span className="absolute left-3 top-8 bottom-8 border-l border-dashed border-ink/20 hidden" aria-hidden="true" />
       <div className="grid md:grid-cols-[110px_1fr] gap-6 md:gap-12">
         <div className="flex md:flex-col items-baseline md:items-start gap-4">
           <span className="font-serif text-5xl sm:text-6xl text-ink/20 group-hover:text-wine/40 transition-colors duration-700">
