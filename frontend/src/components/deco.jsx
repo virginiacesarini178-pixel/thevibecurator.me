@@ -32,6 +32,28 @@ export const Sunburst = ({ className = "" }) => (
   </svg>
 );
 
+export const FanCorner = ({ className = "" }) => (
+  <svg
+    viewBox="0 0 40 40"
+    className={className}
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="1"
+    aria-hidden="true"
+  >
+    <path d="M38 2 A36 36 0 0 0 2 38" />
+    <path d="M30 2 A28 28 0 0 0 2 30" />
+    <path d="M22 2 A20 20 0 0 0 2 22" />
+  </svg>
+);
+
+export const Diamond = ({ className = "" }) => (
+  <span
+    className={`inline-block w-[7px] h-[7px] rotate-45 border border-gold/70 ${className}`}
+    aria-hidden="true"
+  />
+);
+
 export const Specimen = ({ children, dark = false, className = "" }) => (
   <span
     className={`relative inline-flex items-center border px-4 pt-3 pb-2.5 font-sans text-[10px] uppercase tracking-[0.25em] font-medium ${
@@ -40,7 +62,7 @@ export const Specimen = ({ children, dark = false, className = "" }) => (
         : "border-gold/35 bg-espresso text-goldlight"
     } ${className}`}
   >
-    <span className="absolute -top-[3px] left-1/2 -translate-x-1/2 w-1.5 h-1.5 rounded-full bg-gold shadow-[inset_0_1px_1px_rgba(255,255,255,0.65)]" />
+    <span className="absolute -top-[3px] left-1/2 -translate-x-1/2 w-1.5 h-1.5 rotate-45 bg-gold shadow-[inset_0_1px_1px_rgba(255,255,255,0.65)]" />
     {children}
   </span>
 );

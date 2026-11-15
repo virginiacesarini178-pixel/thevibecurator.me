@@ -84,7 +84,7 @@ export const Hero = () => {
             <button
               data-testid="hero-cta-button"
               onClick={() => scrollToId("#contact")}
-              className="rounded-full border border-gold/50 text-gold font-sans text-xs uppercase tracking-[0.22em] px-8 py-4 hover:bg-gold hover:text-ink transition-colors duration-500"
+              className="deco-cut-sm bg-gold text-ink font-sans text-xs font-semibold uppercase tracking-[0.22em] px-8 py-4 hover:bg-goldlight transition-colors duration-500"
             >
               Start a conversation →
             </button>

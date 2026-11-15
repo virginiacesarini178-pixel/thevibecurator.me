@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { Reveal, Eyebrow } from "../Reveal";
-import { DecoFrame, Sunburst, PlaybillRule } from "../deco";
+import { DecoFrame, Sunburst, PlaybillRule, FanCorner } from "../deco";
 
 export const Article = ({ eyebrow, heading, paragraphs, subsections, rhythmTitle, rhythm, outro }) => (
   <section className="bg-ink py-24 sm:py-36">
@@ -293,7 +293,7 @@ export const Senses = ({ eyebrow, heading, items }) => (
           {heading}
         </h2>
       </Reveal>
-      <div className="mt-16 grid sm:grid-cols-2 lg:grid-cols-3 gap-px bg-gold/15 border border-gold/15 rounded-3xl overflow-hidden">
+      <div className="mt-16 grid sm:grid-cols-2 lg:grid-cols-3 gap-px bg-gold/15 border border-gold/15 overflow-hidden">
         {items.map((s, i) => (
           <Reveal key={s.name} delay={0.05 * i} className="h-full">
             <div
@@ -303,6 +303,7 @@ export const Senses = ({ eyebrow, heading, items }) => (
                 i % 2 === 0 ? "bg-espresso" : "bg-ink/60"
               }`}
             >
+              <FanCorner className="absolute top-0 right-0 w-10 h-10 text-gold/30 pointer-events-none" />
               {s.image && (
                 <img
                   src={s.image}
@@ -315,7 +316,11 @@ export const Senses = ({ eyebrow, heading, items }) => (
                   {s.name}
                 </h3>
                 <p className="mt-3 font-serif italic text-lg text-gold/90">{s.tagline}</p>
-                <p className="mt-5 font-sans font-light text-sm sm:text-base text-cream/60 group-hover:text-cream/85 transition-colors duration-700 leading-relaxed">
+                <div className="mt-4 w-10">
+                  <div className="h-[2px] bg-gold/50" />
+                  <div className="h-px mt-[2px] bg-gold/30" />
+                </div>
+                <p className="mt-4 font-sans font-light text-sm sm:text-base text-cream/60 group-hover:text-cream/85 transition-colors duration-700 leading-relaxed">
                   {s.text}
                 </p>
               </div>
@@ -497,7 +502,7 @@ export const Modules = ({ eyebrow, heading, items }) => (
             <div
               data-testid={`module-${i + 1}`}
               data-cursor
-              className="group h-full rounded-2xl border border-goldlight/15 bg-ink/40 p-8 hover:border-gold/45 transition-colors duration-700"
+              className="group h-full deco-cut-sm border border-goldlight/15 bg-ink/40 p-8 hover:border-gold/45 transition-colors duration-700"
             >
               <span className="font-sans text-xs tracking-[0.25em] text-gold/50">
                 {String(i + 1).padStart(2, "0")}
@@ -535,7 +540,7 @@ export const Impact = ({ eyebrow, heading, stats, summary, disclaimer }) => (
           <Reveal key={s.label} delay={0.07 * i} className="h-full">
             <div
               data-testid={`impact-stat-${i + 1}`}
-              className="h-full rounded-2xl border border-goldlight/20 bg-ink/50 p-8"
+              className="h-full deco-cut-sm border border-goldlight/20 bg-ink/50 p-8"
             >
               <p className="font-display text-4xl sm:text-5xl text-gold">{s.value}</p>
               <p className="mt-3 font-sans text-xs uppercase tracking-[0.22em] text-cream/85">
@@ -552,7 +557,7 @@ export const Impact = ({ eyebrow, heading, stats, summary, disclaimer }) => (
         ))}
       </div>
       <Reveal delay={0.2}>
-        <div className="mt-10 rounded-2xl border border-goldlight/15 bg-ink/40 p-8 grid sm:grid-cols-3 gap-8">
+        <div className="mt-10 deco-cut-sm border border-goldlight/15 bg-ink/40 p-8 grid sm:grid-cols-3 gap-8">
           {summary.map((s) => (
             <div key={s.label}>
               <p className="font-sans text-[11px] uppercase tracking-[0.25em] text-cream/50">

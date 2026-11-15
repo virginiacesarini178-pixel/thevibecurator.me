@@ -25,13 +25,11 @@ const Choice = ({ label, selected, onClick, testid }) => (
     type="button"
     data-testid={testid}
     onClick={onClick}
-    className={`rounded-full border px-6 py-3.5 font-sans text-sm sm:text-base font-light text-left transition-colors duration-500 ${
-      selected
-        ? "border-gold bg-gold/15 text-goldlight"
-        : "border-goldlight/20 text-cream/70 hover:border-gold/60 hover:text-cream"
-    }`}
+    className={`deco-pill ${selected ? "deco-pill-on" : ""}`}
   >
-    {label}
+    <span className="deco-pill-in font-sans text-sm sm:text-base font-light">
+      {label}
+    </span>
   </button>
 );
 
@@ -139,7 +137,7 @@ export const Contact = () => {
                 <button
                   data-testid="contact-cta-button"
                   onClick={() => setOpen(true)}
-                  className="rounded-full bg-gold text-ink font-sans text-xs sm:text-sm font-semibold uppercase tracking-[0.22em] px-10 py-5 hover:bg-goldlight transition-colors duration-500 shadow-[0_15px_45px_rgba(197,160,89,0.25)]"
+                  className="deco-cut bg-gold text-ink font-sans text-xs sm:text-sm font-semibold uppercase tracking-[0.22em] px-10 py-5 hover:bg-goldlight transition-colors duration-500 shadow-[0_15px_45px_rgba(197,160,89,0.25)]"
                 >
                   Start a conversation →
                 </button>
@@ -166,12 +164,12 @@ export const Contact = () => {
                   <span className="font-sans text-[10px] uppercase tracking-[0.3em] text-gold/70">
                     Scene {String(step + 1).padStart(2, "0")} / 04
                   </span>
-                  <div className="flex gap-2">
+                  <div className="flex gap-3 items-center">
                     {[0, 1, 2, 3].map((i) => (
                       <span
                         key={i}
-                        className={`h-1 rounded-full transition-all duration-700 ${
-                          i <= step ? "w-8 bg-gold" : "w-4 bg-cream/15"
+                        className={`w-2.5 h-2.5 rotate-45 border transition-colors duration-700 ${
+                          i <= step ? "bg-gold border-gold" : "border-cream/25"
                         }`}
                       />
                     ))}
@@ -244,14 +242,14 @@ export const Contact = () => {
                           value={form.name}
                           onChange={(e) => set("name", e.target.value)}
                           placeholder="Name"
-                          className="w-full bg-ink/50 border border-goldlight/20 rounded-full px-6 py-4 font-sans font-light text-cream placeholder:text-cream/30 focus:outline-none focus:border-gold/60 transition-colors duration-500"
+                          className="w-full bg-ink/50 border border-goldlight/20 deco-cut-sm px-6 py-4 font-sans font-light text-cream placeholder:text-cream/30 focus:outline-none focus:border-gold/60 transition-colors duration-500"
                         />
                         <input
                           data-testid="company-input"
                           value={form.company}
                           onChange={(e) => set("company", e.target.value)}
                           placeholder="Company (optional)"
-                          className="w-full bg-ink/50 border border-goldlight/20 rounded-full px-6 py-4 font-sans font-light text-cream placeholder:text-cream/30 focus:outline-none focus:border-gold/60 transition-colors duration-500"
+                          className="w-full bg-ink/50 border border-goldlight/20 deco-cut-sm px-6 py-4 font-sans font-light text-cream placeholder:text-cream/30 focus:outline-none focus:border-gold/60 transition-colors duration-500"
                         />
                         <input
                           data-testid="email-input"
@@ -259,7 +257,7 @@ export const Contact = () => {
                           value={form.email}
                           onChange={(e) => set("email", e.target.value)}
                           placeholder="Email"
-                          className="w-full bg-ink/50 border border-goldlight/20 rounded-full px-6 py-4 font-sans font-light text-cream placeholder:text-cream/30 focus:outline-none focus:border-gold/60 transition-colors duration-500"
+                          className="w-full bg-ink/50 border border-goldlight/20 deco-cut-sm px-6 py-4 font-sans font-light text-cream placeholder:text-cream/30 focus:outline-none focus:border-gold/60 transition-colors duration-500"
                         />
                       </div>
                     </motion.div>
@@ -289,7 +287,7 @@ export const Contact = () => {
                       data-testid="form-continue-button"
                       onClick={() => canContinue && setStep((s) => s + 1)}
                       disabled={!canContinue}
-                      className={`rounded-full font-sans text-xs font-semibold uppercase tracking-[0.22em] px-8 py-4 transition-colors duration-500 ${
+                      className={`deco-cut-sm font-sans text-xs font-semibold uppercase tracking-[0.22em] px-8 py-4 transition-colors duration-500 ${
                         canContinue
                           ? "bg-gold text-ink hover:bg-goldlight"
                           : "bg-cream/10 text-cream/30 cursor-not-allowed"
@@ -302,7 +300,7 @@ export const Contact = () => {
                       data-testid="contact-submit-button"
                       onClick={submit}
                       disabled={!canContinue || sending}
-                      className={`rounded-full font-sans text-xs font-semibold uppercase tracking-[0.22em] px-8 py-4 transition-colors duration-500 ${
+                      className={`deco-cut-sm font-sans text-xs font-semibold uppercase tracking-[0.22em] px-8 py-4 transition-colors duration-500 ${
                         canContinue && !sending
                           ? "bg-gold text-ink hover:bg-goldlight"
                           : "bg-cream/10 text-cream/30 cursor-not-allowed"

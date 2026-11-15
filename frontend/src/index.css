@@ -126,6 +126,37 @@ img { user-select: none; }
     .deco-frame-fill { clip-path: none; height: 100%; }
 }
 
+/* Chamfered Art Deco cuts */
+.deco-cut {
+    clip-path: polygon(12px 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%, 0 12px);
+}
+.deco-cut-sm {
+    clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
+}
+
+/* Deco outlined pill (double-layer so the chamfer keeps its gold edge) */
+.deco-pill {
+    --cut: 9px;
+    display: inline-block;
+    padding: 1px;
+    background: rgba(226, 195, 130, 0.35);
+    clip-path: polygon(var(--cut) 0, 100% 0, 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, 0 100%, 0 var(--cut));
+    transition: background 0.5s ease;
+    text-align: left;
+}
+.deco-pill:hover { background: rgba(197, 160, 89, 0.8); }
+.deco-pill-in {
+    display: block;
+    clip-path: polygon(var(--cut) 0, 100% 0, 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, 0 100%, 0 var(--cut));
+    background: rgba(36, 7, 10, 0.45);
+    color: rgba(253, 251, 247, 0.75);
+    padding: 14px 24px;
+    transition: background 0.5s ease, color 0.5s ease;
+}
+.deco-pill:hover .deco-pill-in { color: #FDFBF7; }
+.deco-pill-on { background: #C5A059; }
+.deco-pill-on .deco-pill-in { background: rgba(197, 160, 89, 0.18); color: #E2C382; }
+
 /* Vintage ticket-stub notches */
 .ticket-notch {
     --notch: 9px;

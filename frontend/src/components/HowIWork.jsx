@@ -98,7 +98,7 @@ const ServiceCard = ({ s, open, onToggle, index }) => (
           <span className="font-serif italic text-5xl sm:text-6xl text-ink/20 group-hover:text-wine/40 transition-colors duration-700">
             {s.step}
           </span>
-          <span className="rounded-full border border-wine/30 text-wine font-sans text-[10px] font-semibold uppercase tracking-[0.28em] px-4 py-1.5">
+          <span className="deco-cut-sm border border-wine/40 bg-creammute text-wine font-sans text-[10px] font-semibold uppercase tracking-[0.28em] px-4 py-1.5">
             {s.descriptor}
           </span>
         </div>
@@ -277,7 +277,7 @@ export const HowIWork = () => {
             <button
               data-testid="services-cta-button"
               onClick={() => scrollToId("#contact")}
-              className="mt-9 rounded-full bg-ink text-cream font-sans text-xs font-semibold uppercase tracking-[0.22em] px-10 py-5 hover:bg-wine transition-colors duration-500"
+              className="mt-9 deco-cut-sm bg-ink text-cream font-sans text-xs font-semibold uppercase tracking-[0.22em] px-10 py-5 hover:bg-wine transition-colors duration-500"
             >
               Start a conversation →
             </button>

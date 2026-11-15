@@ -54,7 +54,7 @@ export const WhatIDo = () => (
                 className="group border-t border-goldlight/15 py-8 sm:py-10"
               >
                 <div className="flex items-baseline gap-5 sm:gap-8">
-                  <span className="relative shrink-0 w-2.5 h-2.5 mt-2 rounded-full bg-gold/80 shadow-[inset_0_1px_1px_rgba(255,255,255,0.6)] group-hover:bg-goldlight transition-colors duration-500" />
+                  <span className="relative shrink-0 w-2.5 h-2.5 mt-3 rotate-45 border border-gold/70 bg-gold/15 group-hover:bg-gold/60 transition-colors duration-500" />
                   <h3 className="font-serif text-4xl sm:text-5xl lg:text-6xl text-cream group-hover:text-gold group-hover:translate-x-2 transition-all duration-700">
                     {d.name}
                   </h3>
