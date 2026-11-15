@@ -55,11 +55,11 @@ export const WhatIDo = () => (
               >
                 <div className="flex items-baseline gap-5 sm:gap-8">
                   <span className="relative shrink-0 w-2.5 h-2.5 mt-3 rotate-45 border border-gold/70 bg-gold/15 group-hover:bg-gold/60 transition-colors duration-500" />
-                  <h3 className="font-serif text-4xl sm:text-5xl lg:text-6xl text-cream group-hover:text-gold group-hover:translate-x-2 transition-all duration-700">
+                  <h3 className="font-serif text-4xl sm:text-5xl lg:text-6xl text-cream group-hover:text-gold transition-colors duration-700">
                     {d.name}
                   </h3>
                 </div>
-                <p className="mt-3 ml-[26px] sm:ml-[42px] max-w-lg font-sans font-light text-cream/55 group-hover:text-cream/85 transition-colors duration-700 text-base sm:text-lg">
+                <p className="mt-3 ml-[26px] sm:ml-[42px] max-w-lg font-serif font-light text-cream/55 group-hover:text-cream/85 transition-colors duration-700 text-base sm:text-lg">
                   {d.desc}
                 </p>
               </div>

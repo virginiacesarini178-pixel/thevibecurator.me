@@ -60,7 +60,7 @@ export const Virginia = () => (
             </div>
           </Reveal>
           <Reveal delay={0.2}>
-            <p className="mt-14 font-sans text-sm uppercase tracking-[0.3em] text-ink/50">
+            <p className="mt-14 font-mono text-sm uppercase tracking-[0.3em] text-ink/50">
               I’m the person behind The Vibe Curator.
             </p>
             <p className="mt-4 font-serif italic text-4xl sm:text-5xl text-ink">

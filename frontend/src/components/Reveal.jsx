@@ -2,11 +2,11 @@ import { motion } from "framer-motion";
 
 export const EASE = [0.16, 1, 0.3, 1];
 
-export const Reveal = ({ children, delay = 0, className = "", y = 40 }) => (
+export const Reveal = ({ children, delay = 0, className = "", y = 40, x = 0 }) => (
   <motion.div
     className={className}
-    initial={{ opacity: 0, y }}
-    whileInView={{ opacity: 1, y: 0 }}
+    initial={{ opacity: 0, y, x }}
+    whileInView={{ opacity: 1, y: 0, x: 0 }}
     viewport={{ once: true, margin: "-60px" }}
     transition={{ duration: 1, delay, ease: EASE }}
   >

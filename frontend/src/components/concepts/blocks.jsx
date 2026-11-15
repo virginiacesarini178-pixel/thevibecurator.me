@@ -204,7 +204,7 @@ export const Principles = ({ items, closing }) => (
         </div>
       </Reveal>
       <Reveal delay={0.15}>
-        <p className="mt-14 max-w-2xl mx-auto font-sans font-light text-cream/65 text-lg leading-relaxed">
+        <p className="mt-14 max-w-2xl mx-auto font-serif font-light text-cream/65 text-lg leading-relaxed">
           {closing}
         </p>
       </Reveal>
@@ -458,7 +458,7 @@ export const Flow = ({ eyebrow, heading, steps, note }) => (
             <span key={s} className="flex items-center">
               <span
                 data-cursor
-                className="rounded-full border border-gold/35 bg-burgundy/50 px-5 py-3 font-sans text-xs sm:text-sm uppercase tracking-[0.18em] text-cream/85 hover:text-goldlight hover:border-gold transition-colors duration-500"
+                className="deco-cut-sm border border-gold/35 bg-burgundy/50 px-5 py-3 font-mono text-xs sm:text-sm uppercase tracking-[0.18em] text-cream/85 hover:text-goldlight hover:border-gold transition-colors duration-500"
               >
                 {s}
               </span>
@@ -564,7 +564,7 @@ export const Impact = ({ eyebrow, heading, stats, summary, disclaimer }) => (
       <Reveal delay={0.25}>
         <p
           data-testid="impact-disclaimer"
-          className="mt-10 text-center font-sans text-sm font-medium uppercase tracking-[0.2em] text-gold border border-gold/40 rounded-full px-6 py-4 max-w-2xl mx-auto"
+          className="mt-10 text-center font-mono text-sm font-medium uppercase tracking-[0.2em] text-gold border border-gold/40 deco-cut-sm px-6 py-4 max-w-2xl mx-auto"
         >
           {disclaimer}
         </p>
@@ -596,7 +596,7 @@ export const Opportunities = ({ eyebrow, heading, body, items, note }) => (
             <span
               key={o}
               data-cursor
-              className="rounded-full border border-goldlight/20 px-6 py-3 font-sans text-sm font-light text-cream/75 hover:text-goldlight hover:border-gold/50 transition-colors duration-500"
+              className="deco-cut-sm border border-goldlight/20 px-6 py-3 font-sans text-sm font-light text-cream/75 hover:text-goldlight hover:border-gold/50 transition-colors duration-500"
             >
               {o}
             </span>
@@ -632,7 +632,7 @@ export const NextConcept = ({ next }) => (
             <p className="mt-4 font-serif text-xl sm:text-2xl text-cream/60">
               {next.subtitle}
             </p>
-            <p className="mt-8 font-sans text-xs uppercase tracking-[0.25em] text-gold group-hover:translate-x-2 transition-transform duration-700 inline-block">
+            <p className="mt-8 font-mono text-xs uppercase tracking-[0.25em] text-gold group-hover:translate-x-2 transition-transform duration-700 inline-block">
               Explore concept →
             </p>
           </div>
@@ -657,7 +657,7 @@ export const ConceptCTA = () => (  <section className="bg-burgundy py-24 sm:py-3
         </h2>
       </Reveal>
       <Reveal delay={0.12}>
-        <p className="mt-8 font-sans font-light text-cream/65 text-base sm:text-lg leading-relaxed">
+        <p className="mt-8 font-serif font-light text-cream/65 text-base sm:text-lg leading-relaxed">
           Have a space, concept, launch or experience you’re thinking about?
           Tell me a little about it. Let’s see what it could feel like.
         </p>

@@ -42,7 +42,7 @@ export const HowDoYouKnow = () => (
         </h2>
       </Reveal>
       <Reveal delay={0.18}>
-        <p className="mt-10 max-w-2xl font-sans font-light text-cream/65 text-lg sm:text-xl leading-relaxed">
+        <p className="mt-10 max-w-2xl font-serif font-light text-cream/65 text-lg sm:text-xl leading-relaxed">
           Not everything that matters can be reduced to a single metric. But an
           experience can be observed, investigated and evaluated.
         </p>
@@ -62,7 +62,7 @@ export const HowDoYouKnow = () => (
               <h3 className="mt-6 font-display uppercase text-xl sm:text-2xl tracking-wide text-cream group-hover:text-goldlight transition-colors duration-700">
                 {l.title}
               </h3>
-              <p className="mt-5 font-sans font-light text-cream/60 group-hover:text-cream/85 transition-colors duration-700 leading-relaxed">
+              <p className="mt-5 font-serif font-light text-cream/60 group-hover:text-cream/85 transition-colors duration-700 leading-relaxed">
                 {l.desc}
               </p>
             </div>

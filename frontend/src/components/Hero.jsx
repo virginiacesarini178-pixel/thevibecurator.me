@@ -30,8 +30,6 @@ export const Hero = () => {
       data-testid="hero-section"
       className="relative min-h-screen bg-ink overflow-hidden flex items-center"
     >
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(92,19,29,0.5),transparent_55%)]" />
-
       <div className="relative z-10 w-full max-w-7xl mx-auto px-6 sm:px-10 pt-32 pb-20 grid lg:grid-cols-[1.25fr_1fr] gap-16 items-center">
         <motion.div style={{ opacity: fade }}>
           <MaskedLine delay={0.12}>
@@ -63,7 +61,7 @@ export const Hero = () => {
               </p>
             </MaskedLine>
             <MaskedLine delay={0.85}>
-              <p className="mt-6 font-sans font-light text-cream/70 text-base sm:text-lg leading-relaxed">
+              <p className="mt-6 font-serif font-light text-cream/70 text-base sm:text-lg leading-relaxed">
                 You already have the story.{" "}
                 <span className="text-cream">I help people feel it.</span>
               </p>
@@ -112,7 +110,7 @@ export const Hero = () => {
               className="w-full h-[380px] sm:h-[480px] lg:h-[560px] object-cover object-[center_20%]"
             />
           </DecoFrame>
-          <div className="absolute -bottom-6 left-4 lg:-left-6 backdrop-blur-xl bg-burgundy/80 border border-goldlight/15 px-6 py-4 shadow-2xl">
+          <div className="absolute -bottom-6 left-4 lg:-left-6 bg-burgundy border border-goldlight/25 px-6 py-4 shadow-2xl">
             <span className="absolute top-0 left-0 w-3 h-3 border-t-2 border-l-2 border-gold/80" aria-hidden="true" />
             <span className="absolute bottom-0 right-0 w-3 h-3 border-b-2 border-r-2 border-gold/80" aria-hidden="true" />
             <p className="font-mono text-[10px] uppercase tracking-[0.3em] text-gold/80">

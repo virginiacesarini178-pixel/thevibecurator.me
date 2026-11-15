@@ -24,7 +24,7 @@ export const VibeStudies = () => (
         </h2>
       </Reveal>
       <Reveal delay={0.18}>
-        <p className="mt-8 max-w-2xl font-sans font-light text-ink/65 text-lg leading-relaxed">
+        <p className="mt-8 max-w-2xl font-serif font-light text-ink/65 text-lg leading-relaxed">
           Independent concepts exploring how physical experiences can be
           designed. Speculative studies, not client work.
         </p>
@@ -32,7 +32,7 @@ export const VibeStudies = () => (
 
       <div className="mt-20 grid lg:grid-cols-12 gap-10 items-start">
         {CONCEPTS.map((c, i) => (
-          <Reveal key={c.slug} delay={0.1 * i} className={`${LAYOUTS[i].span} ${LAYOUTS[i].offset} h-full`}>
+          <Reveal key={c.slug} delay={0.1 * i} x={i === 0 ? -36 : 36} className={`${LAYOUTS[i].span} ${LAYOUTS[i].offset} h-full`}>
             <Link
               data-testid={`concept-card-${c.slug}`}
               to={`/concepts/${c.slug}`}
@@ -58,7 +58,7 @@ export const VibeStudies = () => (
                 <p className="mt-3 font-serif text-lg sm:text-xl text-wine/80">
                   {c.subtitle}
                 </p>
-                <p className="mt-5 font-sans font-light text-ink/65 leading-relaxed flex-1">
+                <p className="mt-5 font-serif font-light text-ink/65 leading-relaxed flex-1">
                   {c.cardText}
                 </p>
                 <span className="mt-8 inline-block font-mono text-xs font-semibold uppercase tracking-[0.25em] text-wine group-hover:translate-x-2 transition-transform duration-700">

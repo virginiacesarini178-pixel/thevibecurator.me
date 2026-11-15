@@ -36,7 +36,7 @@ export const TheQuestion = () => (
       </Reveal>
 
       <Reveal delay={0.2}>
-        <p className="mt-10 max-w-2xl font-sans font-light text-ink/70 text-lg sm:text-xl leading-relaxed">
+        <p className="mt-10 max-w-2xl font-serif font-light text-ink/70 text-lg sm:text-xl leading-relaxed">
           Your brand already tells a story.
           <br />
           But what does it feel like to actually live it?

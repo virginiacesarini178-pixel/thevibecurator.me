@@ -86,8 +86,6 @@ export const Contact = () => {
       data-testid="contact-section"
       className="relative bg-ink py-32 sm:py-44 overflow-hidden"
     >
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_left,rgba(92,19,29,0.55),transparent_60%)]" />
-
       <div className="relative z-10 max-w-5xl mx-auto px-6 sm:px-10">
         <Reveal>
           <p
@@ -124,7 +122,7 @@ export const Contact = () => {
             </div>
           </Reveal>
           <Reveal delay={0.24}>
-            <p className="mt-12 text-center max-w-xl mx-auto font-sans font-light text-cream/65 text-base sm:text-lg leading-relaxed">
+            <p className="mt-12 text-center max-w-xl mx-auto font-serif font-light text-cream/65 text-base sm:text-lg leading-relaxed">
               Have a space, concept, launch or experience you’re thinking
               about? Tell me a little about it. Let’s see what it could feel
               like.
@@ -154,7 +152,7 @@ export const Contact = () => {
                 exit={{ opacity: 0, y: -30 }}
                 transition={{ duration: 0.8, ease: EASE }}
                 data-testid="conversational-form"
-                className="mt-14 max-w-2xl mx-auto relative backdrop-blur-xl bg-burgundy/60 border border-goldlight/15 rounded-[2rem] p-8 sm:p-14 shadow-2xl"
+                className="mt-14 max-w-2xl mx-auto relative bg-burgundy border border-goldlight/20 rounded-[2rem] p-8 sm:p-14 shadow-2xl"
               >
                 <span className="absolute top-4 left-4 w-5 h-5 border-t-2 border-l-2 border-gold/70" aria-hidden="true" />
                 <span className="absolute top-4 right-4 w-5 h-5 border-t-2 border-r-2 border-gold/70" aria-hidden="true" />
@@ -207,7 +205,7 @@ export const Contact = () => {
                         onChange={(e) => set("about", e.target.value)}
                         rows={6}
                         placeholder="The space, the idea, the feeling you’re after, in your own words."
-                        className="mt-8 w-full bg-ink/50 border border-goldlight/20 rounded-2xl p-6 font-sans font-light text-cream placeholder:text-cream/30 focus:outline-none focus:border-gold/60 transition-colors duration-500 resize-none"
+                        className="mt-8 w-full bg-ink/50 border border-goldlight/20 rounded-2xl p-6 font-serif font-light text-cream placeholder:text-cream/30 focus:outline-none focus:border-gold/60 transition-colors duration-500 resize-none"
                       />
                     </motion.div>
                   )}
@@ -242,14 +240,14 @@ export const Contact = () => {
                           value={form.name}
                           onChange={(e) => set("name", e.target.value)}
                           placeholder="Name"
-                          className="w-full bg-ink/50 border border-goldlight/20 deco-cut-sm px-6 py-4 font-sans font-light text-cream placeholder:text-cream/30 focus:outline-none focus:border-gold/60 transition-colors duration-500"
+                          className="w-full bg-ink/50 border border-goldlight/20 deco-cut-sm px-6 py-4 font-serif font-light text-cream placeholder:text-cream/30 focus:outline-none focus:border-gold/60 transition-colors duration-500"
                         />
                         <input
                           data-testid="company-input"
                           value={form.company}
                           onChange={(e) => set("company", e.target.value)}
                           placeholder="Company (optional)"
-                          className="w-full bg-ink/50 border border-goldlight/20 deco-cut-sm px-6 py-4 font-sans font-light text-cream placeholder:text-cream/30 focus:outline-none focus:border-gold/60 transition-colors duration-500"
+                          className="w-full bg-ink/50 border border-goldlight/20 deco-cut-sm px-6 py-4 font-serif font-light text-cream placeholder:text-cream/30 focus:outline-none focus:border-gold/60 transition-colors duration-500"
                         />
                         <input
                           data-testid="email-input"
@@ -257,7 +255,7 @@ export const Contact = () => {
                           value={form.email}
                           onChange={(e) => set("email", e.target.value)}
                           placeholder="Email"
-                          className="w-full bg-ink/50 border border-goldlight/20 deco-cut-sm px-6 py-4 font-sans font-light text-cream placeholder:text-cream/30 focus:outline-none focus:border-gold/60 transition-colors duration-500"
+                          className="w-full bg-ink/50 border border-goldlight/20 deco-cut-sm px-6 py-4 font-serif font-light text-cream placeholder:text-cream/30 focus:outline-none focus:border-gold/60 transition-colors duration-500"
                         />
                       </div>
                     </motion.div>
@@ -320,12 +318,12 @@ export const Contact = () => {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.9, ease: EASE }}
                 data-testid="form-confirmation"
-                className="mt-14 max-w-2xl mx-auto text-center backdrop-blur-xl bg-burgundy/60 border border-gold/25 rounded-[2rem] p-14 sm:p-20 shadow-2xl"
+                className="mt-14 max-w-2xl mx-auto text-center relative bg-burgundy border border-gold/25 rounded-[2rem] p-14 sm:p-20 shadow-2xl"
               >
                 <p className="font-serif font-light text-3xl sm:text-5xl text-cream leading-tight">
                   Something interesting starts here.
                 </p>
-                <p className="mt-6 font-sans font-light text-cream/75 text-lg">
+                <p className="mt-6 font-serif font-light text-cream/75 text-lg">
                   I’ll be in touch soon.
                 </p>
                 <p className="mt-10 font-mono text-[11px] uppercase tracking-[0.3em] text-gold/60">
@@ -350,7 +348,7 @@ export const Contact = () => {
                 href="https://www.linkedin.com/in/thevibecurator"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="font-sans text-xs uppercase tracking-[0.25em] text-cream/50 hover:text-gold transition-colors duration-500"
+                className="font-mono text-xs uppercase tracking-[0.25em] text-cream/50 hover:text-gold transition-colors duration-500"
               >
                 LinkedIn ↗
               </a>

@@ -87,7 +87,7 @@ const SERVICES = [
 ];
 
 const ServiceCard = ({ s, open, onToggle, index }) => (
-  <Reveal delay={0.08 * index}>
+  <Reveal delay={0.08 * index} x={index % 2 === 0 ? -28 : 28}>
     <div
       data-testid={`service-${s.id}`}
       className="group ticket-notch relative bg-cream border border-ink/15 px-6 sm:px-12 py-12 sm:py-14 shadow-[0_20px_50px_rgba(36,7,10,0.08)] hover:shadow-[0_30px_70px_rgba(36,7,10,0.16)] transition-shadow duration-700"
@@ -115,7 +115,7 @@ const ServiceCard = ({ s, open, onToggle, index }) => (
             {s.desc.map((p, i) => (
               <p
                 key={i}
-                className="font-sans font-light text-ink/70 text-base sm:text-lg leading-relaxed"
+                className="font-serif font-light text-ink/70 text-base sm:text-lg leading-relaxed"
               >
                 {p}
               </p>
@@ -171,7 +171,7 @@ const ServiceCard = ({ s, open, onToggle, index }) => (
                           className="flex items-baseline gap-3 border-b border-goldlight/10 py-3.5"
                         >
                           <span className="text-gold text-[9px]">✦</span>
-                          <span className="font-sans font-light text-cream/85 text-sm sm:text-base">
+                          <span className="font-serif font-light text-cream/85 text-sm sm:text-base">
                             {r}
                           </span>
                         </motion.div>
@@ -183,7 +183,7 @@ const ServiceCard = ({ s, open, onToggle, index }) => (
                         <p className="font-mono text-[10px] uppercase tracking-[0.28em] text-gold/60">
                           Format
                         </p>
-                        <p className="mt-2 font-sans font-light text-sm text-cream/85 leading-relaxed">
+                        <p className="mt-2 font-serif font-light text-sm text-cream/85 leading-relaxed">
                           {s.format}
                         </p>
                       </div>
@@ -191,7 +191,7 @@ const ServiceCard = ({ s, open, onToggle, index }) => (
                         <p className="font-mono text-[10px] uppercase tracking-[0.28em] text-gold/60">
                           Timeline
                         </p>
-                        <p className="mt-2 font-sans font-light text-sm text-cream/85 leading-relaxed">
+                        <p className="mt-2 font-serif font-light text-sm text-cream/85 leading-relaxed">
                           {s.timeline}
                         </p>
                       </div>
@@ -199,7 +199,7 @@ const ServiceCard = ({ s, open, onToggle, index }) => (
                         <p className="font-mono text-[10px] uppercase tracking-[0.28em] text-gold/60">
                           Best for
                         </p>
-                        <p className="mt-2 font-sans font-light text-sm text-cream/75 leading-relaxed">
+                        <p className="mt-2 font-serif font-light text-sm text-cream/75 leading-relaxed">
                           {s.bestFor}
                         </p>
                       </div>
@@ -245,7 +245,7 @@ export const HowIWork = () => {
               <span>“What should happen?”</span>
               <span>“How do we make it happen?”</span>
             </div>
-            <p className="mt-6 max-w-xl font-sans font-light text-ink/60 text-base leading-relaxed">
+            <p className="mt-6 max-w-xl font-serif font-light text-ink/60 text-base leading-relaxed">
               A connected progression, not a package. Each service can stand
               alone. Start where your brand is.
             </p>
@@ -269,7 +269,7 @@ export const HowIWork = () => {
             <p className="font-serif font-light text-2xl sm:text-4xl text-ink">
               Not sure where to start?
             </p>
-            <p className="mt-5 font-sans font-light text-ink/65 text-base sm:text-lg leading-relaxed">
+            <p className="mt-5 font-serif font-light text-ink/65 text-base sm:text-lg leading-relaxed">
               Tell me what you’re building.
               <br />
               We’ll figure out what needs to happen next.
