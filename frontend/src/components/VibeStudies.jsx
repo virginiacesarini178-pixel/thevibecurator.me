@@ -49,19 +49,19 @@ export const VibeStudies = () => (
               <div className="border-t border-dashed border-ink/25 mx-6" />
               <div className="p-8 sm:p-12 flex flex-col flex-1">
                 <div className="flex items-center gap-4 flex-wrap">
-                  <span className="font-serif italic text-3xl text-wine/30">{c.number}</span>
+                  <span className="font-serif text-3xl text-wine/30">{c.number}</span>
                   <Specimen dark>{c.label}</Specimen>
                 </div>
                 <h3 className="mt-6 font-display uppercase text-2xl sm:text-4xl tracking-wide text-ink group-hover:text-wine transition-colors duration-700">
                   {c.title}
                 </h3>
-                <p className="mt-3 font-serif italic text-lg sm:text-xl text-wine/80">
+                <p className="mt-3 font-serif text-lg sm:text-xl text-wine/80">
                   {c.subtitle}
                 </p>
                 <p className="mt-5 font-sans font-light text-ink/65 leading-relaxed flex-1">
                   {c.cardText}
                 </p>
-                <span className="mt-8 inline-block font-sans text-xs font-semibold uppercase tracking-[0.25em] text-wine group-hover:translate-x-2 transition-transform duration-700">
+                <span className="mt-8 inline-block font-mono text-xs font-semibold uppercase tracking-[0.25em] text-wine group-hover:translate-x-2 transition-transform duration-700">
                   Explore concept →
                 </span>
               </div>

@@ -38,7 +38,7 @@ export const HowDoYouKnow = () => (
         <Eyebrow>How do you know it works?</Eyebrow>
       </Reveal>
       <Reveal delay={0.1}>
-        <h2 className="mt-8 font-serif italic font-light text-4xl sm:text-6xl lg:text-7xl text-cream leading-tight">
+        <h2 className="mt-8 font-serif font-light text-4xl sm:text-6xl lg:text-7xl text-cream leading-tight">
           But how do you <span className="text-goldlight">know</span>?
         </h2>
       </Reveal>
@@ -93,7 +93,7 @@ export const HowDoYouKnow = () => (
               </div>
               <p
                 data-testid="evidence-closing"
-                className="text-center font-serif italic font-light text-2xl sm:text-3xl lg:text-4xl text-ink/90 leading-relaxed"
+                className="text-center font-serif font-light text-2xl sm:text-3xl lg:text-4xl text-ink/90 leading-relaxed"
               >
                 “You don’t measure ‘vibe’. You define what the experience is
                 supposed to do, identify the signals that matter, and look for

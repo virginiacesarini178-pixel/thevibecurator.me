@@ -56,7 +56,7 @@ export const Diamond = ({ className = "" }) => (
 
 export const Specimen = ({ children, dark = false, className = "" }) => (
   <span
-    className={`relative inline-flex items-center border px-4 pt-3 pb-2.5 font-sans text-[10px] uppercase tracking-[0.25em] font-medium ${
+    className={`relative inline-flex items-center border px-4 pt-3 pb-2.5 font-mono text-[10px] uppercase tracking-[0.25em] font-medium ${
       dark
         ? "border-wine/35 bg-creammute text-ink"
         : "border-gold/35 bg-espresso text-goldlight"
@@ -82,7 +82,7 @@ export const BrassCorner = ({ className = "" }) => (
 
 export const SceneTag = ({ children, className = "" }) => (
   <span
-    className={`inline-flex items-center gap-3 font-sans text-[10px] font-semibold uppercase tracking-[0.3em] text-wine ${className}`}
+    className={`inline-flex items-center gap-3 font-mono text-[10px] font-semibold uppercase tracking-[0.3em] text-wine ${className}`}
   >
     <span className="w-6 h-px bg-wine/50" />
     {children}

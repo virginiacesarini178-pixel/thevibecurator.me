@@ -11,10 +11,10 @@ const DIMENSIONS = [
 
 const ReturnQuote = ({ className = "" }) => (
   <div data-testid="dimension-return" className={className}>
-    <p className="font-sans text-[11px] uppercase tracking-[0.3em] text-gold/70">
+    <p className="font-mono text-[11px] uppercase tracking-[0.3em] text-gold/70">
       Return
     </p>
-    <p className="mt-4 font-serif italic text-2xl sm:text-4xl text-goldlight leading-snug">
+    <p className="mt-4 font-serif text-2xl sm:text-4xl text-goldlight leading-snug">
       “The experience people want to come back to.”
     </p>
   </div>

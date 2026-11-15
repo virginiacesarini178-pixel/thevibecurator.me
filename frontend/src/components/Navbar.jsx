@@ -60,7 +60,7 @@ export const Navbar = () => {
                 key={l.href}
                 data-testid={`nav-link-${l.label.toLowerCase().replace(/\s+/g, "-")}`}
                 onClick={() => go(l.href)}
-                className="font-sans text-[11px] uppercase tracking-[0.2em] text-cream/60 hover:text-gold transition-colors duration-500 underline decoration-gold/0 underline-offset-8 hover:decoration-gold/70"
+                className="font-mono text-[11px] uppercase tracking-[0.2em] text-cream/60 hover:text-gold transition-colors duration-500 underline decoration-gold/0 underline-offset-8 hover:decoration-gold/70"
               >
                 {l.label}
               </button>
@@ -70,7 +70,7 @@ export const Navbar = () => {
           <button
             data-testid="nav-cta-button"
             onClick={() => go("#contact")}
-            className="hidden sm:block ml-4 deco-cut-sm bg-gold text-ink font-sans text-[11px] font-semibold uppercase tracking-[0.18em] px-5 py-2.5 hover:bg-goldlight transition-colors duration-500 whitespace-nowrap"
+            className="hidden sm:block ml-4 deco-cut-sm bg-gold text-ink font-mono text-[11px] font-semibold uppercase tracking-[0.18em] px-5 py-2.5 hover:bg-goldlight transition-colors duration-500 whitespace-nowrap"
           >
             Start a conversation
           </button>

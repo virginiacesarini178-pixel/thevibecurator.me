@@ -92,7 +92,7 @@ export const Contact = () => {
         <Reveal>
           <p
             data-testid="final-statement"
-            className="font-serif italic font-light text-3xl sm:text-5xl lg:text-6xl text-cream leading-tight text-center"
+            className="font-serif font-light text-3xl sm:text-5xl lg:text-6xl text-cream leading-tight text-center"
           >
             The world’s a stage.
             <br />
@@ -115,7 +115,7 @@ export const Contact = () => {
                 (t) => (
                   <span
                     key={t}
-                    className="font-serif italic text-lg sm:text-xl text-cream/60 border-b border-gold/25 pb-1"
+                    className="font-serif text-lg sm:text-xl text-cream/60 border-b border-gold/25 pb-1"
                   >
                     {t}
                   </span>
@@ -137,7 +137,7 @@ export const Contact = () => {
                 <button
                   data-testid="contact-cta-button"
                   onClick={() => setOpen(true)}
-                  className="deco-cut bg-gold text-ink font-sans text-xs sm:text-sm font-semibold uppercase tracking-[0.22em] px-10 py-5 hover:bg-goldlight transition-colors duration-500 shadow-[0_15px_45px_rgba(197,160,89,0.25)]"
+                  className="deco-cut bg-gold text-ink font-mono text-xs sm:text-sm font-semibold uppercase tracking-[0.22em] px-10 py-5 hover:bg-goldlight transition-colors duration-500 shadow-[0_15px_45px_rgba(197,160,89,0.25)]"
                 >
                   Start a conversation →
                 </button>
@@ -161,7 +161,7 @@ export const Contact = () => {
                 <span className="absolute bottom-4 left-4 w-5 h-5 border-b-2 border-l-2 border-gold/70" aria-hidden="true" />
                 <span className="absolute bottom-4 right-4 w-5 h-5 border-b-2 border-r-2 border-gold/70" aria-hidden="true" />
                 <div className="flex items-center justify-between mb-12">
-                  <span className="font-sans text-[10px] uppercase tracking-[0.3em] text-gold/70">
+                  <span className="font-mono text-[10px] uppercase tracking-[0.3em] text-gold/70">
                     Scene {String(step + 1).padStart(2, "0")} / 04
                   </span>
                   <div className="flex gap-3 items-center">
@@ -179,7 +179,7 @@ export const Contact = () => {
                 <AnimatePresence mode="wait">
                   {step === 0 && (
                     <motion.div key="s0" {...stepMotion}>
-                      <h3 className="font-serif italic text-2xl sm:text-4xl text-cream">
+                      <h3 className="font-serif text-2xl sm:text-4xl text-cream">
                         What are you working on?
                       </h3>
                       <div className="mt-8 flex flex-col sm:flex-row sm:flex-wrap gap-3">
@@ -198,7 +198,7 @@ export const Contact = () => {
 
                   {step === 1 && (
                     <motion.div key="s1" {...stepMotion}>
-                      <h3 className="font-serif italic text-2xl sm:text-4xl text-cream">
+                      <h3 className="font-serif text-2xl sm:text-4xl text-cream">
                         Tell me a little about it
                       </h3>
                       <textarea
@@ -214,7 +214,7 @@ export const Contact = () => {
 
                   {step === 2 && (
                     <motion.div key="s2" {...stepMotion}>
-                      <h3 className="font-serif italic text-2xl sm:text-4xl text-cream">
+                      <h3 className="font-serif text-2xl sm:text-4xl text-cream">
                         What would you like to explore?
                       </h3>
                       <div className="mt-8 flex flex-col gap-3">
@@ -233,7 +233,7 @@ export const Contact = () => {
 
                   {step === 3 && (
                     <motion.div key="s3" {...stepMotion}>
-                      <h3 className="font-serif italic text-2xl sm:text-4xl text-cream">
+                      <h3 className="font-serif text-2xl sm:text-4xl text-cream">
                         Your details
                       </h3>
                       <div className="mt-8 space-y-5">
@@ -275,7 +275,7 @@ export const Contact = () => {
                     <button
                       data-testid="form-back-button"
                       onClick={() => setStep((s) => s - 1)}
-                      className="font-sans text-xs uppercase tracking-[0.22em] text-cream/45 hover:text-cream transition-colors duration-500"
+                      className="font-mono text-xs uppercase tracking-[0.22em] text-cream/45 hover:text-cream transition-colors duration-500"
                     >
                       ← Back
                     </button>
@@ -287,7 +287,7 @@ export const Contact = () => {
                       data-testid="form-continue-button"
                       onClick={() => canContinue && setStep((s) => s + 1)}
                       disabled={!canContinue}
-                      className={`deco-cut-sm font-sans text-xs font-semibold uppercase tracking-[0.22em] px-8 py-4 transition-colors duration-500 ${
+                      className={`deco-cut-sm font-mono text-xs font-semibold uppercase tracking-[0.22em] px-8 py-4 transition-colors duration-500 ${
                         canContinue
                           ? "bg-gold text-ink hover:bg-goldlight"
                           : "bg-cream/10 text-cream/30 cursor-not-allowed"
@@ -300,7 +300,7 @@ export const Contact = () => {
                       data-testid="contact-submit-button"
                       onClick={submit}
                       disabled={!canContinue || sending}
-                      className={`deco-cut-sm font-sans text-xs font-semibold uppercase tracking-[0.22em] px-8 py-4 transition-colors duration-500 ${
+                      className={`deco-cut-sm font-mono text-xs font-semibold uppercase tracking-[0.22em] px-8 py-4 transition-colors duration-500 ${
                         canContinue && !sending
                           ? "bg-gold text-ink hover:bg-goldlight"
                           : "bg-cream/10 text-cream/30 cursor-not-allowed"
@@ -322,13 +322,13 @@ export const Contact = () => {
                 data-testid="form-confirmation"
                 className="mt-14 max-w-2xl mx-auto text-center backdrop-blur-xl bg-burgundy/60 border border-gold/25 rounded-[2rem] p-14 sm:p-20 shadow-2xl"
               >
-                <p className="font-serif italic font-light text-3xl sm:text-5xl text-cream leading-tight">
+                <p className="font-serif font-light text-3xl sm:text-5xl text-cream leading-tight">
                   Something interesting starts here.
                 </p>
                 <p className="mt-6 font-sans font-light text-cream/75 text-lg">
                   I’ll be in touch soon.
                 </p>
-                <p className="mt-10 font-sans text-[11px] uppercase tracking-[0.3em] text-gold/60">
+                <p className="mt-10 font-mono text-[11px] uppercase tracking-[0.3em] text-gold/60">
                   London · UK &amp; International
                 </p>
               </motion.div>
@@ -340,7 +340,7 @@ export const Contact = () => {
               <a
                 data-testid="contact-email-link"
                 href="mailto:hello@thevibecurator.me"
-                className="font-serif italic text-xl sm:text-2xl text-cream/80 hover:text-gold transition-colors duration-500"
+                className="font-serif text-xl sm:text-2xl text-cream/80 hover:text-gold transition-colors duration-500"
               >
                 hello@thevibecurator.me
               </a>

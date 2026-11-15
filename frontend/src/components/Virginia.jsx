@@ -20,10 +20,10 @@ export const Virginia = () => (
                 className="w-full h-[420px] sm:h-[560px] object-cover transition-transform duration-[1600ms] ease-out group-hover:scale-105"
               />
               <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-ink/70 to-transparent p-8">
-                <p className="font-sans text-[10px] uppercase tracking-[0.3em] text-goldlight">
+                <p className="font-mono text-[10px] uppercase tracking-[0.3em] text-goldlight">
                   Founder
                 </p>
-                <p className="font-serif italic text-cream text-2xl mt-1">
+                <p className="font-serif text-cream text-2xl mt-1">
                   Virginia Cesarini
                 </p>
               </div>

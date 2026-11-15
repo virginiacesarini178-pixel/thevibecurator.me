@@ -48,7 +48,7 @@ export const HowISee = () => (
             “
           </span>
           <PlaybillRule className="mb-10" />
-          <p className="font-serif italic font-light text-2xl sm:text-4xl text-cream/90 leading-relaxed">
+          <p className="font-serif font-light text-2xl sm:text-4xl text-cream/90 leading-relaxed">
             “I don’t believe every brand needs more ‘experience’. Sometimes it
             needs more intention. Sometimes less. Sometimes the most
             interesting experience is already hiding inside the brand.”

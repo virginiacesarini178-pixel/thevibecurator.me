@@ -21,7 +21,7 @@ export const Footer = () => (
         </div>
       </div>
       <div className="mt-8 flex flex-col sm:flex-row items-center justify-between gap-6">
-        <p className="font-sans text-[11px] uppercase tracking-[0.25em] text-cream/35">
+        <p className="font-mono text-[11px] uppercase tracking-[0.25em] text-cream/35">
           Sensory Experience Design · London · UK &amp; International
         </p>
         <p className="font-sans text-[11px] text-cream/30 border border-goldlight/15 px-4 py-2">

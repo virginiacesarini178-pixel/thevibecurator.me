@@ -95,10 +95,10 @@ const ServiceCard = ({ s, open, onToggle, index }) => (
       <span className="absolute left-3 top-8 bottom-8 border-l border-dashed border-ink/20" aria-hidden="true" />
       <div className="grid md:grid-cols-[110px_1fr] gap-6 md:gap-12">
         <div className="flex md:flex-col items-baseline md:items-start gap-4">
-          <span className="font-serif italic text-5xl sm:text-6xl text-ink/20 group-hover:text-wine/40 transition-colors duration-700">
+          <span className="font-serif text-5xl sm:text-6xl text-ink/20 group-hover:text-wine/40 transition-colors duration-700">
             {s.step}
           </span>
-          <span className="deco-cut-sm border border-wine/40 bg-creammute text-wine font-sans text-[10px] font-semibold uppercase tracking-[0.28em] px-4 py-1.5">
+          <span className="deco-cut-sm border border-wine/40 bg-creammute text-wine font-mono text-[10px] font-semibold uppercase tracking-[0.28em] px-4 py-1.5">
             {s.descriptor}
           </span>
         </div>
@@ -108,7 +108,7 @@ const ServiceCard = ({ s, open, onToggle, index }) => (
           <h3 className="mt-4 font-display uppercase text-2xl sm:text-4xl tracking-wide text-ink group-hover:text-wine transition-colors duration-700">
             {s.name}
           </h3>
-          <p className="mt-3 font-serif italic text-xl sm:text-2xl text-wine/80">
+          <p className="mt-3 font-serif text-xl sm:text-2xl text-wine/80">
             {s.tagline}
           </p>
           <div className="mt-5 max-w-2xl space-y-4">
@@ -126,7 +126,7 @@ const ServiceCard = ({ s, open, onToggle, index }) => (
             data-testid={`explore-${s.id}`}
             onClick={onToggle}
             aria-expanded={open}
-            className="mt-7 inline-flex items-center gap-3 font-sans text-xs font-semibold uppercase tracking-[0.25em] text-wine hover:text-ink transition-colors duration-500"
+            className="mt-7 inline-flex items-center gap-3 font-mono text-xs font-semibold uppercase tracking-[0.25em] text-wine hover:text-ink transition-colors duration-500"
           >
             <span>{open ? "Close" : "Explore"}</span>
             <motion.span
@@ -158,7 +158,7 @@ const ServiceCard = ({ s, open, onToggle, index }) => (
                 >
                   <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(92,19,29,0.5),transparent_60%)]" />
                   <div className="relative z-10">
-                    <p className="font-sans text-[11px] uppercase tracking-[0.3em] text-gold/80">
+                    <p className="font-mono text-[11px] uppercase tracking-[0.3em] text-gold/80">
                       You receive
                     </p>
                     <div className="mt-6 grid sm:grid-cols-2 gap-x-10">
@@ -180,7 +180,7 @@ const ServiceCard = ({ s, open, onToggle, index }) => (
 
                     <div className="mt-10 grid sm:grid-cols-3 gap-8">
                       <div>
-                        <p className="font-sans text-[10px] uppercase tracking-[0.28em] text-gold/60">
+                        <p className="font-mono text-[10px] uppercase tracking-[0.28em] text-gold/60">
                           Format
                         </p>
                         <p className="mt-2 font-sans font-light text-sm text-cream/85 leading-relaxed">
@@ -188,7 +188,7 @@ const ServiceCard = ({ s, open, onToggle, index }) => (
                         </p>
                       </div>
                       <div>
-                        <p className="font-sans text-[10px] uppercase tracking-[0.28em] text-gold/60">
+                        <p className="font-mono text-[10px] uppercase tracking-[0.28em] text-gold/60">
                           Timeline
                         </p>
                         <p className="mt-2 font-sans font-light text-sm text-cream/85 leading-relaxed">
@@ -196,7 +196,7 @@ const ServiceCard = ({ s, open, onToggle, index }) => (
                         </p>
                       </div>
                       <div>
-                        <p className="font-sans text-[10px] uppercase tracking-[0.28em] text-gold/60">
+                        <p className="font-mono text-[10px] uppercase tracking-[0.28em] text-gold/60">
                           Best for
                         </p>
                         <p className="mt-2 font-sans font-light text-sm text-cream/75 leading-relaxed">
@@ -236,11 +236,11 @@ export const HowIWork = () => {
 
         <Reveal delay={0.18}>
           <div data-testid="service-journey" className="mt-12">
-            <p className="font-sans text-xs sm:text-sm font-semibold uppercase tracking-[0.3em] text-ink">
+            <p className="font-mono text-xs sm:text-sm font-semibold uppercase tracking-[0.3em] text-ink">
               Audit <span className="text-wine mx-1">→</span> Blueprint{" "}
               <span className="text-wine mx-1">→</span> Design
             </p>
-            <div className="mt-4 flex flex-col sm:flex-row sm:gap-10 gap-1 font-serif italic text-lg sm:text-xl text-wine/75">
+            <div className="mt-4 flex flex-col sm:flex-row sm:gap-10 gap-1 font-serif text-lg sm:text-xl text-wine/75">
               <span>“What is happening?”</span>
               <span>“What should happen?”</span>
               <span>“How do we make it happen?”</span>
@@ -266,7 +266,7 @@ export const HowIWork = () => {
 
         <Reveal delay={0.1}>
           <div data-testid="services-soft-cta" className="border-t border-ink/15 pt-16 mt-16 text-center">
-            <p className="font-serif italic font-light text-2xl sm:text-4xl text-ink">
+            <p className="font-serif font-light text-2xl sm:text-4xl text-ink">
               Not sure where to start?
             </p>
             <p className="mt-5 font-sans font-light text-ink/65 text-base sm:text-lg leading-relaxed">
@@ -277,7 +277,7 @@ export const HowIWork = () => {
             <button
               data-testid="services-cta-button"
               onClick={() => scrollToId("#contact")}
-              className="mt-9 deco-cut-sm bg-ink text-cream font-sans text-xs font-semibold uppercase tracking-[0.22em] px-10 py-5 hover:bg-wine transition-colors duration-500"
+              className="mt-9 deco-cut-sm bg-ink text-cream font-mono text-xs font-semibold uppercase tracking-[0.22em] px-10 py-5 hover:bg-wine transition-colors duration-500"
             >
               Start a conversation →
             </button>

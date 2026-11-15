@@ -40,7 +40,7 @@ export const Hero = () => {
           <MaskedLine delay={0.2}>
             <p
               data-testid="hero-descriptor"
-              className="font-sans text-[11px] sm:text-xs uppercase tracking-[0.35em] text-gold/80 mb-8"
+              className="font-mono text-[11px] sm:text-xs uppercase tracking-[0.35em] text-gold/80 mb-8"
             >
               Sensory Experience Designer · Vibe Curator
             </p>
@@ -57,7 +57,7 @@ export const Hero = () => {
             <MaskedLine delay={0.7}>
               <p
                 data-testid="hero-headline"
-                className="font-serif italic font-light text-cream text-2xl sm:text-4xl leading-snug"
+                className="font-serif font-light text-cream text-2xl sm:text-4xl leading-snug"
               >
                 “I design experiences people come back for.”
               </p>
@@ -84,14 +84,14 @@ export const Hero = () => {
             <button
               data-testid="hero-cta-button"
               onClick={() => scrollToId("#contact")}
-              className="deco-cut-sm bg-gold text-ink font-sans text-xs font-semibold uppercase tracking-[0.22em] px-8 py-4 hover:bg-goldlight transition-colors duration-500"
+              className="deco-cut-sm bg-gold text-ink font-mono text-xs font-semibold uppercase tracking-[0.22em] px-8 py-4 hover:bg-goldlight transition-colors duration-500"
             >
               Start a conversation →
             </button>
             <button
               data-testid="hero-explore-button"
               onClick={() => scrollToId("#the-question")}
-              className="font-sans text-xs uppercase tracking-[0.22em] text-cream/50 hover:text-cream transition-colors duration-500"
+              className="font-mono text-xs uppercase tracking-[0.22em] text-cream/50 hover:text-cream transition-colors duration-500"
             >
               Step inside ↓
             </button>
@@ -115,7 +115,7 @@ export const Hero = () => {
           <div className="absolute -bottom-6 left-4 lg:-left-6 backdrop-blur-xl bg-burgundy/80 border border-goldlight/15 px-6 py-4 shadow-2xl">
             <span className="absolute top-0 left-0 w-3 h-3 border-t-2 border-l-2 border-gold/80" aria-hidden="true" />
             <span className="absolute bottom-0 right-0 w-3 h-3 border-b-2 border-r-2 border-gold/80" aria-hidden="true" />
-            <p className="font-sans text-[10px] uppercase tracking-[0.3em] text-gold/80">
+            <p className="font-mono text-[10px] uppercase tracking-[0.3em] text-gold/80">
               Act I
             </p>
             <p className="font-serif italic text-cream/90 text-lg mt-1">
@@ -132,7 +132,7 @@ export const Hero = () => {
         transition={{ delay: 1.8, duration: 1 }}
         className="absolute bottom-8 left-1/2 -translate-x-1/2 hidden sm:flex flex-col items-center gap-3"
       >
-        <span className="font-sans text-[10px] uppercase tracking-[0.35em] text-cream/40">
+        <span className="font-mono text-[10px] uppercase tracking-[0.35em] text-cream/40">
           Scroll
         </span>
         <motion.span

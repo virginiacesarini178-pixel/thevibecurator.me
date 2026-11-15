@@ -29,7 +29,7 @@ export const MaskedLine = ({ children, delay = 0, className = "" }) => (
 
 export const Eyebrow = ({ children, dark = false, className = "" }) => (
   <p
-    className={`font-sans text-[11px] sm:text-xs uppercase tracking-[0.3em] font-medium ${
+    className={`font-mono text-[11px] sm:text-xs uppercase tracking-[0.3em] font-medium ${
       dark ? "text-wine/70" : "text-gold/70"
     } ${className}`}
   >

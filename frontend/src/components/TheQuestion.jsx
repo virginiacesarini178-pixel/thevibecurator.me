@@ -23,7 +23,7 @@ export const TheQuestion = () => (
       </Reveal>
 
       <Reveal delay={0.1}>
-        <h2 className="mt-8 font-serif italic font-light text-4xl sm:text-6xl lg:text-7xl leading-[1.05] tracking-tight max-w-4xl">
+        <h2 className="mt-8 font-serif font-light text-4xl sm:text-6xl lg:text-7xl leading-[1.05] tracking-tight max-w-4xl">
           What does your brand{" "}
           <span className="text-wine">feel</span> like?
         </h2>
