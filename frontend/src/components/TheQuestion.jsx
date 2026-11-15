@@ -12,15 +12,6 @@ const QUESTIONS = [
 
 const NUMERALS = ["I", "II", "III", "IV", "V", "VI"];
 
-const ROW_STYLES = [
-  "sm:ml-0",
-  "sm:ml-24",
-  "sm:ml-48",
-  "sm:mr-48 sm:flex-row-reverse sm:text-right",
-  "sm:mr-24 sm:flex-row-reverse sm:text-right",
-  "sm:mr-0 sm:flex-row-reverse sm:text-right",
-];
-
 const FrameDiamond = ({ className }) => (
   <span
     aria-hidden="true"
@@ -65,26 +56,56 @@ export const TheQuestion = () => (
           <FrameDiamond className="-bottom-[7px] -left-[7px]" />
           <FrameDiamond className="-bottom-[7px] -right-[7px]" />
 
-          <div className="space-y-14 sm:space-y-20">
-            {QUESTIONS.map((q, i) => (
-              <Reveal key={q} delay={0.06 * i}>
+          <div className="relative max-w-4xl mx-auto space-y-10 sm:space-y-14">
+            <div
+              className="hidden sm:block absolute left-1/2 top-2 bottom-2 w-px bg-wine/15 -translate-x-1/2"
+              aria-hidden="true"
+            />
+            {QUESTIONS.map((q, i) => {
+              const left = i % 2 === 0;
+              const numeralCell = (
                 <div
-                  data-testid={`question-${i + 1}`}
-                  data-cursor
-                  className={`group relative flex items-center gap-6 sm:gap-10 ${ROW_STYLES[i]}`}
+                  className={`sm:flex-1 max-sm:-order-1 ${
+                    left ? "sm:text-left" : "sm:text-right"
+                  }`}
                 >
-                  <span className="font-serif font-light shrink-0 text-6xl sm:text-8xl leading-none text-wine/20 group-hover:text-wine/45 transition-colors duration-700 select-none">
+                  <span className="font-serif font-light text-3xl sm:text-6xl leading-none text-wine/25 group-hover:text-wine/50 transition-colors duration-700 select-none">
                     {NUMERALS[i]}
                   </span>
-                  <p className="font-serif font-light text-2xl sm:text-4xl lg:text-[2.75rem] leading-tight text-ink/85 group-hover:text-wine transition-colors duration-700">
+                </div>
+              );
+              const textCell = (
+                <div className={`sm:flex-1 ${left ? "sm:text-right" : "sm:text-left"}`}>
+                  <p className="font-serif font-light text-2xl sm:text-3xl lg:text-4xl leading-tight text-ink/85 group-hover:text-wine transition-colors duration-700">
                     {q}
                   </p>
                 </div>
-              </Reveal>
-            ))}
+              );
+              return (
+                <Reveal key={q} delay={0.05 * i}>
+                  <div
+                    data-testid={`question-${i + 1}`}
+                    data-cursor
+                    className="group relative grid sm:grid-cols-2 items-start sm:items-center gap-2 sm:gap-10"
+                  >
+                    {left ? (
+                      <>
+                        {textCell}
+                        {numeralCell}
+                      </>
+                    ) : (
+                      <>
+                        {numeralCell}
+                        {textCell}
+                      </>
+                    )}
+                  </div>
+                </Reveal>
+              );
+            })}
           </div>
 
-          <div className="mt-16 sm:mt-20 flex items-center justify-center gap-4" aria-hidden="true">
+          <div className="mt-14 sm:mt-16 flex items-center justify-center gap-4" aria-hidden="true">
             <span className="w-16 h-px bg-wine/30" />
             <span className="w-[7px] h-[7px] rotate-45 border border-wine/50" />
             <span className="w-16 h-px bg-wine/30" />
