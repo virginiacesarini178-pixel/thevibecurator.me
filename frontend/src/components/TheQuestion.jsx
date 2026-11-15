@@ -10,22 +10,39 @@ const QUESTIONS = [
   "Why do they come back?",
 ];
 
+const NUMERALS = ["I", "II", "III", "IV", "V", "VI"];
+
+const ROW_STYLES = [
+  "sm:ml-0",
+  "sm:ml-24",
+  "sm:ml-48",
+  "sm:mr-48 sm:flex-row-reverse sm:text-right",
+  "sm:mr-24 sm:flex-row-reverse sm:text-right",
+  "sm:mr-0 sm:flex-row-reverse sm:text-right",
+];
+
+const FrameDiamond = ({ className }) => (
+  <span
+    aria-hidden="true"
+    className={`absolute w-3 h-3 rotate-45 bg-cream border border-wine/50 ${className}`}
+  />
+);
+
 export const TheQuestion = () => (
   <section
     id="the-question"
     data-testid="the-question-section"
     className="relative bg-cream text-ink py-28 sm:py-40"
   >
-    <div className="max-w-7xl mx-auto px-6 sm:px-10">
+    <div className="max-w-6xl mx-auto px-6 sm:px-10">
       <Reveal className="flex flex-col items-center">
         <Sunburst className="w-16 text-wine/50 mb-6" />
         <Eyebrow dark>The Question</Eyebrow>
       </Reveal>
 
       <Reveal delay={0.1}>
-        <h2 className="mt-8 font-serif font-light text-4xl sm:text-6xl lg:text-7xl leading-[1.05] tracking-tight max-w-4xl">
-          What does your brand{" "}
-          <span className="text-wine">feel</span> like?
+        <h2 className="mt-10 font-display uppercase text-3xl sm:text-5xl lg:text-6xl leading-[1.08] tracking-wide max-w-4xl">
+          What does your brand <span className="text-wine">feel</span> like?
         </h2>
       </Reveal>
 
@@ -37,28 +54,43 @@ export const TheQuestion = () => (
         </p>
       </Reveal>
 
-      <div className="mt-20 grid sm:grid-cols-2 gap-x-16">
-        {QUESTIONS.map((q, i) => (
-          <Reveal key={q} delay={0.08 * i}>
-            <div
-              data-testid={`question-${i + 1}`}
-              data-cursor
-              className={`group py-8 sm:py-10 flex items-baseline gap-6 ${
-                i % 2 === 1
-                  ? "sm:ml-14 bg-creammute/70 border border-ink/10 px-6 sm:px-8"
-                  : "border-t border-ink/15"
-              }`}
-            >
-              <span className="shrink-0 w-9 h-9 flex items-center justify-center border border-wine/40 font-sans text-xs tracking-[0.15em] text-wine/70 group-hover:bg-wine group-hover:text-cream transition-colors duration-500">
-                {String(i + 1).padStart(2, "0")}
-              </span>
-              <p className="font-serif text-2xl sm:text-3xl lg:text-4xl text-ink/85 group-hover:text-wine group-hover:translate-x-2 transition-all duration-700">
-                {q}
-              </p>
-            </div>
-          </Reveal>
-        ))}
-      </div>
+      <Reveal delay={0.25}>
+        <div className="relative mt-20 border-2 border-wine/25 px-6 py-16 sm:px-16 sm:py-24">
+          <div
+            className="absolute inset-2 sm:inset-3 border border-gold/45 pointer-events-none"
+            aria-hidden="true"
+          />
+          <FrameDiamond className="-top-[7px] -left-[7px]" />
+          <FrameDiamond className="-top-[7px] -right-[7px]" />
+          <FrameDiamond className="-bottom-[7px] -left-[7px]" />
+          <FrameDiamond className="-bottom-[7px] -right-[7px]" />
+
+          <div className="space-y-14 sm:space-y-20">
+            {QUESTIONS.map((q, i) => (
+              <Reveal key={q} delay={0.06 * i}>
+                <div
+                  data-testid={`question-${i + 1}`}
+                  data-cursor
+                  className={`group relative flex items-center gap-6 sm:gap-10 ${ROW_STYLES[i]}`}
+                >
+                  <span className="font-serif font-light shrink-0 text-6xl sm:text-8xl leading-none text-wine/20 group-hover:text-wine/45 transition-colors duration-700 select-none">
+                    {NUMERALS[i]}
+                  </span>
+                  <p className="font-serif font-light text-2xl sm:text-4xl lg:text-[2.75rem] leading-tight text-ink/85 group-hover:text-wine transition-colors duration-700">
+                    {q}
+                  </p>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+
+          <div className="mt-16 sm:mt-20 flex items-center justify-center gap-4" aria-hidden="true">
+            <span className="w-16 h-px bg-wine/30" />
+            <span className="w-[7px] h-[7px] rotate-45 border border-wine/50" />
+            <span className="w-16 h-px bg-wine/30" />
+          </div>
+        </div>
+      </Reveal>
     </div>
   </section>
 );
