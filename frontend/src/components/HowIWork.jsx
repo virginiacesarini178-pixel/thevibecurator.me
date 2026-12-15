@@ -12,77 +12,100 @@ const SERVICES = [
     name: "The Vibe Audit",
     tagline: "See what your experience is actually saying.",
     desc: [
-      "A strategic investigation into how an existing physical experience is being lived.",
-      "I examine how your brand translates through space, senses, atmosphere and the customer journey, identifying what feels coherent, where the experience loses impact and where opportunities remain unexplored.",
+      "A strategic investigation into how your existing physical experience is being lived, perceived and remembered.",
+      "I explore the relationship between your brand, your space and the people moving through it, examining everything from sensory details and atmosphere to human interactions, emotional responses and the customer journey.",
+      "I identify what works, where the experience loses coherence, which needs may be going unnoticed and where thoughtful changes could make a meaningful difference.",
+      "Sometimes, the greatest opportunities lie in the smallest details.",
+      "The result is a clear diagnosis and a prioritised set of recommendations to help you decide what to improve, preserve or reconsider.",
     ],
     receive: [
-      "Experience Diagnosis",
-      "Brand Experience Analysis",
-      "Customer Journey Review",
-      "Sensory & Atmosphere Analysis",
-      "Behaviour & Experience Observations",
-      "Experience Gaps",
-      "Priority Opportunities",
-      "Vibe Direction",
+      "Experience Audit Report",
+      "Brand & Experience Coherence Analysis",
+      "Customer Journey Mapping",
+      "Sensory & Atmosphere Review",
+      "Emotional Journey Analysis",
+      "Behavioural Insights & Customer Feedback Review",
+      "Experience Gaps & Missed Opportunities",
+      "Prioritised Recommendations",
+      "Final Consultation",
     ],
-    format: "Remote, using agreed documentation, visual material, available data and feedback.",
+    format:
+      "Remote, using agreed documentation, photographs, video walkthroughs, available customer feedback, business data and team insights.",
     timeline: "Typically 2–3 weeks, depending on scope and available evidence.",
     bestFor:
-      "Brands with an existing physical experience that want to understand what is happening before deciding what to change.",
+      "Brands, retailers, theatres and cultural venues with an existing physical experience that want to understand what is happening before deciding what to change.",
   },
   {
     id: "blueprint",
     step: "02",
     descriptor: "Define",
     name: "The Vibe Blueprint",
-    tagline: "Define how your brand should be felt.",
+    tagline: "Define how your world should feel.",
     desc: [
-      "A strategic foundation for creating a physical experience that feels unmistakably yours.",
-      "The Vibe Blueprint translates brand identity into an experiential direction, defining the emotional territory, atmosphere, sensory language, customer journey, rituals and signature moments that should shape the experience.",
-      "It establishes the principles that will guide the design, keeping every decision connected to the brand's identity and intentions.",
+      "Every distinctive experience begins with a clear creative direction.",
+      "The Vibe Blueprint translates your identity, story and ambitions into an experiential strategy.",
+      "I explore the world behind your brand, the people you want to reach and the relationship you want to build with them. From there, I develop the central creative concept, emotional journey, sensory language and principles that will shape the experience.",
+      "What should people feel when they enter your world? What should they discover? What will make them want to return?",
+      "Together, we establish a creative foundation that guides future decisions and keeps every element connected to your identity and intentions.",
     ],
     receive: [
-      "Experience Vision",
-      "Emotional & Vibe Direction",
+      "Editorial Concept Book",
+      "Creative Research & Cultural References",
+      "Core Experiential Concept",
+      "Narrative & Emotional Framework",
+      "Customer or Audience Journey",
       "Sensory Strategy",
-      "Customer Journey",
+      "Visual & Atmospheric Direction",
+      "Signature Moments & Ritual Direction",
       "Experience Principles",
-      "Ritual & Interaction Direction",
-      "Signature Moments",
-      "Spatial & Environmental Direction",
-      "Experience North Star",
+      "Development Recommendations",
     ],
-    format: "Remote strategy and concept definition.",
+    format:
+      "Remote creative research, strategy and concept development, with collaborative review sessions.",
     timeline: "Typically 3–5 weeks, depending on scope and complexity.",
     bestFor:
-      "Brands creating something new, evolving their physical presence or needing a clear experiential direction before design begins.",
+      "Brands and organisations developing a new experience, evolving their physical presence or seeking a distinctive creative direction before detailed design begins.",
   },
   {
     id: "design",
     step: "03",
     descriptor: "Design",
     name: "Experience Design",
-    tagline: "Turn the strategy into something people can actually feel.",
+    tagline: "Create a world people can feel part of.",
     desc: [
-      "The strategy is defined. Now it takes shape.",
-      "Experience Design translates the Vibe Blueprint into a tangible spatial experience, developing the concept, visitor journey, zones, sensory touchpoints, interactions and signature moments that bring the brand world to life.",
-      "The result is a developed experience concept and a clear direction for the people who will take it into technical design and production.",
+      "This is where an idea becomes an experience.",
+      "I develop original concepts and design how an experience unfolds, from the first moment of anticipation to the details people carry home with them.",
+      "I consider how people move, what they encounter, what they hear, touch and discover, how they interact and how their emotions evolve throughout the journey.",
+      "A sound that quietly introduces a story. A ritual that belongs exclusively to your brand. A moment of discovery that makes someone feel they have stepped into another world.",
+      "From a personalised fragrance discovery ritual to a theatrical audience experience, a literary event or a fashion pop-up, every element is developed around the identity of the project and the people experiencing it.",
+      "Experience Design can be commissioned independently or following The Vibe Blueprint. Where necessary, strategic development is incorporated into the scope of the project.",
+      "The result is a fully developed creative concept, supported by clear guidance for the specialists responsible for its technical development and realisation.",
     ],
     receive: [
-      "Experience Concept",
-      "Experience Journey & Spatial Zones",
-      "Conceptual Spatial Experience Plan",
+      "Complete Experience Concept",
+      "Editorial Experience Design Document",
+      "Creative Research & Visual References",
+      "Narrative & Emotional Journey",
+      "Cinematic Storyboards",
+      "Concept Visualisations",
+      "Spatial Journey & Experience Zones",
       "Sensory Touchpoints",
-      "Interaction & Ritual Concepts",
-      "Spatial & Environmental Direction",
-      "Sound, Scent & Lighting Direction",
-      "Specialist & Production Briefs",
-      "Implementation Priorities",
+      "Sound, Scent, Lighting & Material Direction",
+      "Signature Rituals & Interaction Design",
+      "Pre- and Post-Experience Touchpoints",
+      "Creative Briefs for Specialists",
+      "Implementation Roadmap",
     ],
-    format: "Remote concept development and design direction, with technical specialists and production partners involved where required.",
-    timeline: "Typically 6–10 weeks for concept development, depending on scope, complexity and review stages. Technical development, production and installation are scoped separately.",
+    additional:
+      "Depending on the nature and requirements of the project, deliverables may also include interactive prototypes, narrative walkthroughs, curated sound references and conceptual visual studies.",
+    format:
+      "Remote concept development and creative design, with specialist collaborators involved where required.",
+    formatNote:
+      "Technical drawings, fabrication, production, installation and third-party services are scoped and quoted separately.",
+    timeline:
+      "Typically 6–10 weeks for concept development. Smaller commissions and more complex projects follow a bespoke timeline.",
     bestFor:
-      "Brands with an established experiential direction that are ready to develop it into a tangible concept and prepare it for implementation.",
+      "Brands, theatres, cultural institutions and creative organisations looking to develop a distinctive physical experience, event, activation, visitor journey or customer ritual.",
   },
 ];
 
@@ -178,6 +201,17 @@ const ServiceCard = ({ s, open, onToggle, index }) => (
                       ))}
                     </div>
 
+                    {s.additional && (
+                      <div className="mt-8">
+                        <p className="font-mono text-[10px] uppercase tracking-[0.28em] text-gold/60">
+                          Additional supporting materials
+                        </p>
+                        <p className="mt-2 font-serif font-light text-sm text-cream/85 leading-relaxed max-w-2xl">
+                          {s.additional}
+                        </p>
+                      </div>
+                    )}
+
                     <div className="mt-10 grid sm:grid-cols-3 gap-8">
                       <div>
                         <p className="font-mono text-[10px] uppercase tracking-[0.28em] text-gold/60">
@@ -186,6 +220,11 @@ const ServiceCard = ({ s, open, onToggle, index }) => (
                         <p className="mt-2 font-serif font-light text-sm text-cream/85 leading-relaxed">
                           {s.format}
                         </p>
+                        {s.formatNote && (
+                          <p className="mt-3 font-serif font-light text-sm text-cream/60 leading-relaxed">
+                            {s.formatNote}
+                          </p>
+                        )}
                       </div>
                       <div>
                         <p className="font-mono text-[10px] uppercase tracking-[0.28em] text-gold/60">
@@ -265,21 +304,25 @@ export const HowIWork = () => {
         </div>
 
         <Reveal delay={0.1}>
-          <div data-testid="services-soft-cta" className="border-t border-ink/15 pt-16 mt-16 text-center">
+          <div data-testid="services-closing" className="border-t border-ink/15 pt-16 mt-16 text-center">
             <p className="font-serif font-light text-2xl sm:text-4xl text-ink">
-              Not sure where to start?
+              Every experience begins somewhere different.
             </p>
-            <p className="mt-5 font-serif font-light text-ink/65 text-base sm:text-lg leading-relaxed">
-              Tell me what you’re building.
-              <br />
-              We’ll figure out what needs to happen next.
+            <p className="mt-5 mx-auto max-w-2xl font-serif font-light text-ink/65 text-base sm:text-lg leading-relaxed">
+              You might need a fresh pair of eyes, a clear creative direction or an entirely new experience.
+            </p>
+            <p className="mt-4 mx-auto max-w-2xl font-serif font-light text-ink/65 text-base sm:text-lg leading-relaxed">
+              Each service can be commissioned independently or combined into a bespoke project, depending on your ambitions, priorities and existing creative direction.
+            </p>
+            <p className="mt-4 mx-auto max-w-2xl font-serif font-light text-ink/65 text-base sm:text-lg leading-relaxed">
+              The scope and deliverables are tailored to each individual brief.
             </p>
             <button
               data-testid="services-cta-button"
               onClick={() => scrollToId("#contact")}
               className="mt-9 deco-cut-sm bg-ink text-cream font-mono text-xs font-semibold uppercase tracking-[0.22em] px-10 py-5 hover:bg-wine transition-colors duration-500"
             >
-              Start a conversation →
+              Let's explore your project →
             </button>
           </div>
         </Reveal>
