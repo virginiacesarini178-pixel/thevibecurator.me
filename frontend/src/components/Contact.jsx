@@ -25,11 +25,13 @@ const Choice = ({ label, selected, onClick, testid }) => (
     type="button"
     data-testid={testid}
     onClick={onClick}
-    className={`deco-pill ${selected ? "deco-pill-on" : ""}`}
+    className={`rounded-full border px-6 py-3.5 font-sans text-sm sm:text-base font-light text-left transition-colors duration-500 ${
+      selected
+        ? "border-gold bg-gold/15 text-goldlight"
+        : "border-goldlight/20 text-cream/70 hover:border-gold/60 hover:text-cream"
+    }`}
   >
-    <span className="deco-pill-in font-sans text-sm sm:text-base font-light">
-      {label}
-    </span>
+    {label}
   </button>
 );
 
@@ -86,11 +88,13 @@ export const Contact = () => {
       data-testid="contact-section"
       className="relative bg-ink py-32 sm:py-44 overflow-hidden"
     >
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_left,rgba(92,19,29,0.55),transparent_60%)]" />
+
       <div className="relative z-10 max-w-5xl mx-auto px-6 sm:px-10">
         <Reveal>
           <p
             data-testid="final-statement"
-            className="font-serif font-light text-3xl sm:text-5xl lg:text-6xl text-cream leading-tight text-center"
+            className="font-serif italic font-light text-3xl sm:text-5xl lg:text-6xl text-cream leading-tight text-center"
           >
             The world’s a stage.
             <br />
@@ -109,23 +113,26 @@ export const Contact = () => {
           </Reveal>
           <Reveal delay={0.18}>
             <div className="mt-10 flex flex-wrap justify-center gap-3">
-              {["An existing space", "A new concept", "A store", "A hotel", "A theatre", "A brand world you want people to actually feel"].map(
+              {["A theatre production", "A shop", "An exhibition", "A product launch", "A cultural event", "A particularly interesting brief"].map(
                 (t) => (
                   <span
                     key={t}
-                    className="font-serif text-lg sm:text-xl text-cream/60 border-b border-gold/25 pb-1"
+                    className="font-serif italic text-lg sm:text-xl text-cream/60 border-b border-gold/25 pb-1"
                   >
-                    {t}
+                    {t}.
                   </span>
                 )
               )}
             </div>
           </Reveal>
           <Reveal delay={0.24}>
-            <p className="mt-12 text-center max-w-xl mx-auto font-serif font-light text-cream/65 text-base sm:text-lg leading-relaxed">
-              Have a space, concept, launch or experience you’re thinking
-              about? Tell me a little about it. Let’s see what it could feel
-              like.
+            <p className="mt-12 text-center max-w-xl mx-auto font-sans font-light text-cream/65 text-base sm:text-lg leading-relaxed">
+              Perhaps you’re planning something new, wondering why an existing
+              space isn’t quite working, or trying to explain an idea to your
+              colleagues for the third time this week.
+            </p>
+            <p className="mt-4 text-center max-w-xl mx-auto font-sans font-light text-cream/65 text-base sm:text-lg leading-relaxed">
+              I’d love to hear about it.
             </p>
           </Reveal>
 
@@ -135,7 +142,7 @@ export const Contact = () => {
                 <button
                   data-testid="contact-cta-button"
                   onClick={() => setOpen(true)}
-                  className="deco-cut bg-gold text-ink font-mono text-xs sm:text-sm font-semibold uppercase tracking-[0.22em] px-10 py-5 hover:bg-goldlight transition-colors duration-500 shadow-[0_15px_45px_rgba(197,160,89,0.25)]"
+                  className="rounded-full bg-gold text-ink font-sans text-xs sm:text-sm font-semibold uppercase tracking-[0.22em] px-10 py-5 hover:bg-goldlight transition-colors duration-500 shadow-[0_15px_45px_rgba(197,160,89,0.25)]"
                 >
                   Start a conversation →
                 </button>
@@ -152,22 +159,18 @@ export const Contact = () => {
                 exit={{ opacity: 0, y: -30 }}
                 transition={{ duration: 0.8, ease: EASE }}
                 data-testid="conversational-form"
-                className="mt-14 max-w-2xl mx-auto relative bg-burgundy border border-goldlight/20 rounded-[2rem] p-8 sm:p-14 shadow-2xl"
+                className="mt-14 max-w-2xl mx-auto backdrop-blur-xl bg-burgundy/60 border border-goldlight/15 rounded-[2rem] p-8 sm:p-14 shadow-2xl"
               >
-                <span className="absolute top-4 left-4 w-5 h-5 border-t-2 border-l-2 border-gold/70" aria-hidden="true" />
-                <span className="absolute top-4 right-4 w-5 h-5 border-t-2 border-r-2 border-gold/70" aria-hidden="true" />
-                <span className="absolute bottom-4 left-4 w-5 h-5 border-b-2 border-l-2 border-gold/70" aria-hidden="true" />
-                <span className="absolute bottom-4 right-4 w-5 h-5 border-b-2 border-r-2 border-gold/70" aria-hidden="true" />
                 <div className="flex items-center justify-between mb-12">
-                  <span className="font-mono text-[10px] uppercase tracking-[0.3em] text-gold/70">
-                    Scene {String(step + 1).padStart(2, "0")} / 04
+                  <span className="font-sans text-[10px] uppercase tracking-[0.3em] text-gold/70">
+                    {String(step + 1).padStart(2, "0")} / 04
                   </span>
-                  <div className="flex gap-3 items-center">
+                  <div className="flex gap-2">
                     {[0, 1, 2, 3].map((i) => (
                       <span
                         key={i}
-                        className={`w-2.5 h-2.5 rotate-45 border transition-colors duration-700 ${
-                          i <= step ? "bg-gold border-gold" : "border-cream/25"
+                        className={`h-1 rounded-full transition-all duration-700 ${
+                          i <= step ? "w-8 bg-gold" : "w-4 bg-cream/15"
                         }`}
                       />
                     ))}
@@ -177,7 +180,7 @@ export const Contact = () => {
                 <AnimatePresence mode="wait">
                   {step === 0 && (
                     <motion.div key="s0" {...stepMotion}>
-                      <h3 className="font-serif text-2xl sm:text-4xl text-cream">
+                      <h3 className="font-serif italic text-2xl sm:text-4xl text-cream">
                         What are you working on?
                       </h3>
                       <div className="mt-8 flex flex-col sm:flex-row sm:flex-wrap gap-3">
@@ -196,7 +199,7 @@ export const Contact = () => {
 
                   {step === 1 && (
                     <motion.div key="s1" {...stepMotion}>
-                      <h3 className="font-serif text-2xl sm:text-4xl text-cream">
+                      <h3 className="font-serif italic text-2xl sm:text-4xl text-cream">
                         Tell me a little about it
                       </h3>
                       <textarea
@@ -205,14 +208,14 @@ export const Contact = () => {
                         onChange={(e) => set("about", e.target.value)}
                         rows={6}
                         placeholder="The space, the idea, the feeling you’re after, in your own words."
-                        className="mt-8 w-full bg-ink/50 border border-goldlight/20 rounded-2xl p-6 font-serif font-light text-cream placeholder:text-cream/30 focus:outline-none focus:border-gold/60 transition-colors duration-500 resize-none"
+                        className="mt-8 w-full bg-ink/50 border border-goldlight/20 rounded-2xl p-6 font-sans font-light text-cream placeholder:text-cream/30 focus:outline-none focus:border-gold/60 transition-colors duration-500 resize-none"
                       />
                     </motion.div>
                   )}
 
                   {step === 2 && (
                     <motion.div key="s2" {...stepMotion}>
-                      <h3 className="font-serif text-2xl sm:text-4xl text-cream">
+                      <h3 className="font-serif italic text-2xl sm:text-4xl text-cream">
                         What would you like to explore?
                       </h3>
                       <div className="mt-8 flex flex-col gap-3">
@@ -231,7 +234,7 @@ export const Contact = () => {
 
                   {step === 3 && (
                     <motion.div key="s3" {...stepMotion}>
-                      <h3 className="font-serif text-2xl sm:text-4xl text-cream">
+                      <h3 className="font-serif italic text-2xl sm:text-4xl text-cream">
                         Your details
                       </h3>
                       <div className="mt-8 space-y-5">
@@ -240,14 +243,14 @@ export const Contact = () => {
                           value={form.name}
                           onChange={(e) => set("name", e.target.value)}
                           placeholder="Name"
-                          className="w-full bg-ink/50 border border-goldlight/20 deco-cut-sm px-6 py-4 font-serif font-light text-cream placeholder:text-cream/30 focus:outline-none focus:border-gold/60 transition-colors duration-500"
+                          className="w-full bg-ink/50 border border-goldlight/20 rounded-full px-6 py-4 font-sans font-light text-cream placeholder:text-cream/30 focus:outline-none focus:border-gold/60 transition-colors duration-500"
                         />
                         <input
                           data-testid="company-input"
                           value={form.company}
                           onChange={(e) => set("company", e.target.value)}
                           placeholder="Company (optional)"
-                          className="w-full bg-ink/50 border border-goldlight/20 deco-cut-sm px-6 py-4 font-serif font-light text-cream placeholder:text-cream/30 focus:outline-none focus:border-gold/60 transition-colors duration-500"
+                          className="w-full bg-ink/50 border border-goldlight/20 rounded-full px-6 py-4 font-sans font-light text-cream placeholder:text-cream/30 focus:outline-none focus:border-gold/60 transition-colors duration-500"
                         />
                         <input
                           data-testid="email-input"
@@ -255,7 +258,7 @@ export const Contact = () => {
                           value={form.email}
                           onChange={(e) => set("email", e.target.value)}
                           placeholder="Email"
-                          className="w-full bg-ink/50 border border-goldlight/20 deco-cut-sm px-6 py-4 font-serif font-light text-cream placeholder:text-cream/30 focus:outline-none focus:border-gold/60 transition-colors duration-500"
+                          className="w-full bg-ink/50 border border-goldlight/20 rounded-full px-6 py-4 font-sans font-light text-cream placeholder:text-cream/30 focus:outline-none focus:border-gold/60 transition-colors duration-500"
                         />
                       </div>
                     </motion.div>
@@ -273,7 +276,7 @@ export const Contact = () => {
                     <button
                       data-testid="form-back-button"
                       onClick={() => setStep((s) => s - 1)}
-                      className="font-mono text-xs uppercase tracking-[0.22em] text-cream/45 hover:text-cream transition-colors duration-500"
+                      className="font-sans text-xs uppercase tracking-[0.22em] text-cream/45 hover:text-cream transition-colors duration-500"
                     >
                       ← Back
                     </button>
@@ -285,7 +288,7 @@ export const Contact = () => {
                       data-testid="form-continue-button"
                       onClick={() => canContinue && setStep((s) => s + 1)}
                       disabled={!canContinue}
-                      className={`deco-cut-sm font-mono text-xs font-semibold uppercase tracking-[0.22em] px-8 py-4 transition-colors duration-500 ${
+                      className={`rounded-full font-sans text-xs font-semibold uppercase tracking-[0.22em] px-8 py-4 transition-colors duration-500 ${
                         canContinue
                           ? "bg-gold text-ink hover:bg-goldlight"
                           : "bg-cream/10 text-cream/30 cursor-not-allowed"
@@ -298,7 +301,7 @@ export const Contact = () => {
                       data-testid="contact-submit-button"
                       onClick={submit}
                       disabled={!canContinue || sending}
-                      className={`deco-cut-sm font-mono text-xs font-semibold uppercase tracking-[0.22em] px-8 py-4 transition-colors duration-500 ${
+                      className={`rounded-full font-sans text-xs font-semibold uppercase tracking-[0.22em] px-8 py-4 transition-colors duration-500 ${
                         canContinue && !sending
                           ? "bg-gold text-ink hover:bg-goldlight"
                           : "bg-cream/10 text-cream/30 cursor-not-allowed"
@@ -318,15 +321,15 @@ export const Contact = () => {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.9, ease: EASE }}
                 data-testid="form-confirmation"
-                className="mt-14 max-w-2xl mx-auto text-center relative bg-burgundy border border-gold/25 rounded-[2rem] p-14 sm:p-20 shadow-2xl"
+                className="mt-14 max-w-2xl mx-auto text-center backdrop-blur-xl bg-burgundy/60 border border-gold/25 rounded-[2rem] p-14 sm:p-20 shadow-2xl"
               >
-                <p className="font-serif font-light text-3xl sm:text-5xl text-cream leading-tight">
+                <p className="font-serif italic font-light text-3xl sm:text-5xl text-cream leading-tight">
                   Something interesting starts here.
                 </p>
-                <p className="mt-6 font-serif font-light text-cream/75 text-lg">
+                <p className="mt-6 font-sans font-light text-cream/75 text-lg">
                   I’ll be in touch soon.
                 </p>
-                <p className="mt-10 font-mono text-[11px] uppercase tracking-[0.3em] text-gold/60">
+                <p className="mt-10 font-sans text-[11px] uppercase tracking-[0.3em] text-gold/60">
                   London · UK &amp; International
                 </p>
               </motion.div>
@@ -338,7 +341,7 @@ export const Contact = () => {
               <a
                 data-testid="contact-email-link"
                 href="mailto:hello@thevibecurator.me"
-                className="font-serif text-xl sm:text-2xl text-cream/80 hover:text-gold transition-colors duration-500"
+                className="font-serif italic text-xl sm:text-2xl text-cream/80 hover:text-gold transition-colors duration-500"
               >
                 hello@thevibecurator.me
               </a>
@@ -348,7 +351,7 @@ export const Contact = () => {
                 href="https://www.linkedin.com/in/thevibecurator"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="font-mono text-xs uppercase tracking-[0.25em] text-cream/50 hover:text-gold transition-colors duration-500"
+                className="font-sans text-xs uppercase tracking-[0.25em] text-cream/50 hover:text-gold transition-colors duration-500"
               >
                 LinkedIn ↗
               </a>

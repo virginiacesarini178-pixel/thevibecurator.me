@@ -3,6 +3,7 @@ import Lenis from "lenis";
 import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import "@/App.css";
 import { setLenis, scrollToTop } from "@/lib/scroll";
+import { CustomCursor } from "@/components/CustomCursor";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import HomePage from "@/pages/HomePage";
@@ -38,6 +39,7 @@ function App() {
       <div className="grain-overlay" aria-hidden="true" />
       <BrowserRouter>
         <ScrollManager />
+        <CustomCursor />
         <Navbar />
         <Routes>
           <Route path="/" element={<HomePage />} />

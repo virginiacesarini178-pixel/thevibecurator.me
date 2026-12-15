@@ -1,17 +1,5 @@
 import { Reveal, Eyebrow } from "./Reveal";
 
-const DETAILS = [
-  "The moment someone enters a space",
-  "Music",
-  "Light",
-  "Scent",
-  "Materials",
-  "Movement",
-  "Pauses",
-  "Rituals",
-  "Moments of friction",
-];
-
 export const HowISee = () => (
   <section
     id="how-i-see"
@@ -29,17 +17,27 @@ export const HowISee = () => (
       </Reveal>
 
       <Reveal delay={0.18}>
-        <div className="mt-16 max-w-3xl grid sm:grid-cols-2 gap-x-14">
-          {DETAILS.map((d, i) => (
-            <p
-              key={d}
-              data-testid={`detail-tag-${i + 1}`}
-              data-cursor
-              className="border-t border-goldlight/10 py-4 font-serif font-light text-lg sm:text-xl text-cream/60 hover:text-goldlight transition-colors duration-500"
-            >
-              {d}
-            </p>
-          ))}
+        <div className="mt-16 max-w-3xl space-y-7 font-serif font-light text-xl sm:text-2xl lg:text-3xl leading-[1.45] text-cream/85">
+          <p>
+            I once left a Burberry exhibition about trench coats
+            disproportionately excited about the sound of rain.
+          </p>
+          <p className="text-cream/60">
+            I’d barely noticed it at first. Then, somewhere between looking at
+            the coats and reading about their history, I realised I could hear
+            a rather miserable afternoon in London.
+          </p>
+          <p>It was perfect.</p>
+          <p className="text-cream/60">
+            I’m interested in decisions like that. Why that particular sound?
+            Why there? What would the room have felt like without it?
+          </p>
+          <p className="text-cream/60">
+            I ask myself similar questions about the way a shop assistant
+            greets someone, what happens in a theatre foyer before the doors
+            open, or why the most interesting part of a visitor’s journey
+            sometimes ends the moment they’ve paid.
+          </p>
         </div>
       </Reveal>
 
@@ -48,10 +46,9 @@ export const HowISee = () => (
           data-testid="how-i-see-quote"
           className="mt-24 max-w-3xl border-l-2 border-gold/50 pl-8 sm:pl-12"
         >
-          <p className="font-serif font-light text-2xl sm:text-4xl text-cream/90 leading-relaxed">
-            “I don’t believe every brand needs more ‘experience’. Sometimes it
-            needs more intention. Sometimes less. Sometimes the most
-            interesting experience is already hiding inside the brand.”
+          <p className="font-serif italic font-light text-2xl sm:text-4xl text-cream/90 leading-relaxed">
+            “I’m particularly fond of ideas that seem obvious once somebody’s
+            thought of them.”
           </p>
         </blockquote>
       </Reveal>

@@ -40,15 +40,13 @@ export const Navbar = () => {
         className="w-full max-w-6xl"
         data-testid="navbar"
       >
-        <div className="backdrop-blur-xl bg-ink/85 border border-gold/30 deco-cut pl-5 pr-2 py-2 flex items-center justify-between shadow-[inset_0_0_0_1px_rgba(253,251,247,0.05),0_20px_50px_rgba(0,0,0,0.45)]">
+        <div className="backdrop-blur-xl bg-ink/75 border border-goldlight/15 rounded-full pl-5 pr-2 py-2 flex items-center justify-between shadow-[0_20px_50px_rgba(0,0,0,0.45)]">
           <button
             data-testid="nav-logo"
             onClick={goHome}
             className="flex items-center gap-3 group"
           >
-            <span className="rounded-full p-[3px] border border-gold/25">
-              <LogoMark className="w-6 h-6 transition-transform duration-700 group-hover:rotate-180" />
-            </span>
+            <LogoMark className="w-7 h-7 transition-transform duration-700 group-hover:rotate-180" />
             <span className="font-display text-[13px] sm:text-sm tracking-[0.18em] text-cream whitespace-nowrap">
               THE VIBE CURATOR
             </span>
@@ -60,7 +58,7 @@ export const Navbar = () => {
                 key={l.href}
                 data-testid={`nav-link-${l.label.toLowerCase().replace(/\s+/g, "-")}`}
                 onClick={() => go(l.href)}
-                className="font-mono text-[11px] uppercase tracking-[0.2em] text-cream/60 hover:text-gold transition-colors duration-500 underline decoration-gold/0 underline-offset-8 hover:decoration-gold/70"
+                className="font-sans text-[11px] uppercase tracking-[0.2em] text-cream/60 hover:text-gold transition-colors duration-500"
               >
                 {l.label}
               </button>
@@ -70,7 +68,7 @@ export const Navbar = () => {
           <button
             data-testid="nav-cta-button"
             onClick={() => go("#contact")}
-            className="hidden sm:block ml-4 deco-cut-sm bg-gold text-ink font-mono text-[11px] font-semibold uppercase tracking-[0.18em] px-5 py-2.5 hover:bg-goldlight transition-colors duration-500 whitespace-nowrap"
+            className="hidden sm:block ml-4 rounded-full bg-gold text-ink font-sans text-[11px] font-semibold uppercase tracking-[0.18em] px-5 py-2.5 hover:bg-goldlight transition-colors duration-500 whitespace-nowrap"
           >
             Start a conversation
           </button>

@@ -9,10 +9,9 @@ module.exports = {
   theme: {
     extend: {
       fontFamily: {
-        display: ['"Limelight"', '"Fraunces"', 'serif'],
-        serif: ['"Fraunces"', 'Georgia', 'serif'],
-        sans: ['"Jost"', 'system-ui', 'sans-serif'],
-        mono: ['"Courier Prime"', '"Courier New"', 'monospace'],
+        display: ['"Limelight"', '"Cormorant Garamond"', 'serif'],
+        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
       },
       colors: {
         cream: '#FDFBF7',

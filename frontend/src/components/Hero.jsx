@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { MaskedLine } from "./Reveal";
-import { DecoFrame, PlaybillRule } from "./deco";
 import { scrollToId } from "../lib/scroll";
 
 export const Hero = () => {
@@ -30,15 +29,14 @@ export const Hero = () => {
       data-testid="hero-section"
       className="relative min-h-screen bg-ink overflow-hidden flex items-center"
     >
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(92,19,29,0.5),transparent_55%)]" />
+
       <div className="relative z-10 w-full max-w-7xl mx-auto px-6 sm:px-10 pt-32 pb-20 grid lg:grid-cols-[1.25fr_1fr] gap-16 items-center">
         <motion.div style={{ opacity: fade }}>
-          <MaskedLine delay={0.12}>
-            <PlaybillRule className="mb-8 max-w-[220px]" />
-          </MaskedLine>
           <MaskedLine delay={0.2}>
             <p
               data-testid="hero-descriptor"
-              className="font-mono text-[11px] sm:text-xs uppercase tracking-[0.35em] text-gold/80 mb-8"
+              className="font-sans text-[11px] sm:text-xs uppercase tracking-[0.35em] text-gold/80 mb-8"
             >
               Sensory Experience Designer · Vibe Curator
             </p>
@@ -55,15 +53,17 @@ export const Hero = () => {
             <MaskedLine delay={0.7}>
               <p
                 data-testid="hero-headline"
-                className="font-serif font-light text-cream text-2xl sm:text-4xl leading-snug"
+                className="font-serif italic font-light text-cream text-2xl sm:text-4xl leading-snug"
               >
                 “I design experiences people come back for.”
               </p>
             </MaskedLine>
             <MaskedLine delay={0.85}>
-              <p className="mt-6 font-serif font-light text-cream/70 text-base sm:text-lg leading-relaxed">
-                You already have the story.{" "}
-                <span className="text-cream">I help people feel it.</span>
+              <p className="mt-6 font-sans font-light text-cream/70 text-base sm:text-lg leading-relaxed">
+                I work with brands, theatres and cultural organisations to
+                design the experience around a product, a place or a story,
+                from the moment someone first hears about it to long after
+                they’ve left.
               </p>
             </MaskedLine>
             <MaskedLine delay={1}>
@@ -82,14 +82,14 @@ export const Hero = () => {
             <button
               data-testid="hero-cta-button"
               onClick={() => scrollToId("#contact")}
-              className="deco-cut-sm bg-gold text-ink font-mono text-xs font-semibold uppercase tracking-[0.22em] px-8 py-4 hover:bg-goldlight transition-colors duration-500"
+              className="rounded-full border border-gold/50 text-gold font-sans text-xs uppercase tracking-[0.22em] px-8 py-4 hover:bg-gold hover:text-ink transition-colors duration-500"
             >
               Start a conversation →
             </button>
             <button
               data-testid="hero-explore-button"
               onClick={() => scrollToId("#the-question")}
-              className="font-mono text-xs uppercase tracking-[0.22em] text-cream/50 hover:text-cream transition-colors duration-500"
+              className="font-sans text-xs uppercase tracking-[0.22em] text-cream/50 hover:text-cream transition-colors duration-500"
             >
               Step inside ↓
             </button>
@@ -101,7 +101,7 @@ export const Hero = () => {
           className="relative mt-12 mb-8 lg:mt-0 lg:mb-0"
         >
           <div className="hero-portrait-in relative">
-          <DecoFrame className="shadow-[0_30px_80px_rgba(0,0,0,0.6)]">
+          <div className="rounded-[2rem] border border-gold/20 overflow-hidden shadow-[0_30px_80px_rgba(0,0,0,0.6)]">
             <img
               src="/images/hero-portrait.webp"
               fetchPriority="high"
@@ -109,11 +109,9 @@ export const Hero = () => {
               alt="Virginia Cesarini, The Vibe Curator"
               className="w-full h-[380px] sm:h-[480px] lg:h-[560px] object-cover object-[center_20%]"
             />
-          </DecoFrame>
-          <div className="absolute -bottom-6 left-4 lg:-left-6 bg-burgundy border border-goldlight/25 px-6 py-4 shadow-2xl">
-            <span className="absolute top-0 left-0 w-3 h-3 border-t-2 border-l-2 border-gold/80" aria-hidden="true" />
-            <span className="absolute bottom-0 right-0 w-3 h-3 border-b-2 border-r-2 border-gold/80" aria-hidden="true" />
-            <p className="font-mono text-[10px] uppercase tracking-[0.3em] text-gold/80">
+          </div>
+          <div className="absolute -bottom-6 left-4 lg:-left-6 backdrop-blur-xl bg-burgundy/80 border border-goldlight/15 rounded-2xl px-6 py-4 shadow-2xl">
+            <p className="font-sans text-[10px] uppercase tracking-[0.3em] text-gold/80">
               Act I
             </p>
             <p className="font-serif italic text-cream/90 text-lg mt-1">
@@ -130,7 +128,7 @@ export const Hero = () => {
         transition={{ delay: 1.8, duration: 1 }}
         className="absolute bottom-8 left-1/2 -translate-x-1/2 hidden sm:flex flex-col items-center gap-3"
       >
-        <span className="font-mono text-[10px] uppercase tracking-[0.35em] text-cream/40">
+        <span className="font-sans text-[10px] uppercase tracking-[0.35em] text-cream/40">
           Scroll
         </span>
         <motion.span
