@@ -110,6 +110,17 @@ let webpackConfig = {
     },
     configure: (webpackConfig) => {
 
+      // Journal articles live in src/content/journal/*.md and must be imported
+      // as raw source (frontmatter + body), not emitted as file URLs.
+      // CRA's catch-all asset rule would otherwise turn them into /static/media/*.md.
+      const oneOf = webpackConfig.module.rules.find((r) => Array.isArray(r.oneOf));
+      if (oneOf) {
+        oneOf.oneOf.unshift({
+          test: /\.md$/,
+          type: "asset/source",
+        });
+      }
+
       // Add ignored patterns to reduce watched directories
         webpackConfig.watchOptions = {
           ...webpackConfig.watchOptions,

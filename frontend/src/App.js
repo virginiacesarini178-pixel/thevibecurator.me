@@ -8,6 +8,8 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import HomePage from "@/pages/HomePage";
 import CaseStudyPage from "@/pages/CaseStudyPage";
+import JournalPage from "@/pages/JournalPage";
+import ArticlePage from "@/pages/ArticlePage";
 
 const ScrollManager = () => {
   const { pathname, hash } = useLocation();
@@ -43,6 +45,8 @@ function App() {
         <Navbar />
         <Routes>
           <Route path="/" element={<HomePage />} />
+          <Route path="/journal" element={<JournalPage />} />
+          <Route path="/journal/:slug" element={<ArticlePage />} />
           <Route path="/concepts/:slug" element={<CaseStudyPage />} />
         </Routes>
         <Footer />

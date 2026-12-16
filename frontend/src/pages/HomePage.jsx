@@ -8,6 +8,7 @@ import { WhatIDo } from "@/components/WhatIDo";
 import { HowIWork } from "@/components/HowIWork";
 import { HowDoYouKnow } from "@/components/HowDoYouKnow";
 import { VibeStudies } from "@/components/VibeStudies";
+import { TheJournal } from "@/components/TheJournal";
 import { HowISee } from "@/components/HowISee";
 import { Virginia } from "@/components/Virginia";
 import { Contact } from "@/components/Contact";
@@ -31,6 +32,7 @@ const HomePage = () => {
       <HowIWork />
       <HowDoYouKnow />
       <VibeStudies />
+      <TheJournal />
       <HowISee />
       <Virginia />
       <Contact />

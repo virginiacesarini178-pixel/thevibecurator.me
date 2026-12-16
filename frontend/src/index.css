@@ -116,3 +116,28 @@ img { user-select: none; }
 @media (prefers-reduced-motion: reduce) {
     .hero-portrait-in { animation: none; }
 }
+
+/* Journal article body typography — calm, readable editorial measure */
+.journal-prose {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-weight: 400;
+    color: #2E1710;
+    font-size: 1.19rem;
+    line-height: 1.72;
+    max-width: 44rem;
+}
+@media (min-width: 768px) {
+    .journal-prose { font-size: 1.28rem; line-height: 1.74; }
+}
+.journal-prose p { margin: 0 0 1.55em 0; }
+.journal-prose em { font-style: italic; }
+.journal-prose strong { font-weight: 600; }
+.journal-prose a {
+    color: #5C131D;
+    text-decoration: underline;
+    text-decoration-color: rgba(197, 160, 89, 0.5);
+    text-underline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+    .journal-fade { animation: none !important; transition: none !important; }
+}
