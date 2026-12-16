@@ -8,7 +8,7 @@ import { scrollToId, scrollToTop } from "../lib/scroll";
 const LINKS = [
   { label: "What I Do", href: "#what-i-do" },
   { label: "Services", href: "#how-i-work" },
-  { label: "Work", href: "#vibe-studies" },
+  { label: "Portfolio", href: "#vibe-studies" },
   { label: "About", href: "#the-person" },
 ];
 

@@ -8,7 +8,7 @@ const MENU = [
   { n: "01", label: "Home", target: "home" },
   { n: "02", label: "What I Do", target: "#what-i-do" },
   { n: "03", label: "Services", target: "#how-i-work" },
-  { n: "04", label: "Work", target: "#vibe-studies" },
+  { n: "04", label: "Portfolio", target: "#vibe-studies" },
   { n: "05", label: "Journal", target: "/journal" },
   { n: "06", label: "About", target: "#the-person" },
   { n: "07", label: "Contact", target: "#contact" },
