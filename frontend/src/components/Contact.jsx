@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Reveal, Eyebrow, EASE } from "./Reveal";
@@ -267,6 +268,11 @@ export const Contact = () => {
                     </motion.div>
                   )}
                 </AnimatePresence>
+
+                <p className="mt-8 font-sans text-sm leading-relaxed text-cream/75">
+                  Virginia Cesarini uses the details you submit to respond to your enquiry. The form is processed by Netlify. See the{" "}
+                  <Link to="/privacy-policy" className="underline underline-offset-4">Privacy Policy</Link>.
+                </p>
 
                 {error && (
                   <p data-testid="form-error" className="mt-6 font-sans text-sm text-goldlight">

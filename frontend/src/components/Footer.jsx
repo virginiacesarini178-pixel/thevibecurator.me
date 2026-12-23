@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { LogoMark } from "./LogoMark";
 
 export const Footer = () => (
@@ -19,5 +20,9 @@ export const Footer = () => (
         © {new Date().getFullYear()} Virginia Cesarini
       </p>
     </div>
+    <nav aria-label="Privacy" className="mt-6 px-6 flex flex-wrap justify-center gap-x-6 gap-y-3 font-sans text-sm text-cream/75">
+      <Link className="underline underline-offset-4" to="/privacy-policy">Privacy Policy</Link>
+      <Link className="underline underline-offset-4" to="/cookie-policy">Cookie Policy</Link>
+    </nav>
   </footer>
 );

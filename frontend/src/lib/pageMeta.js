@@ -24,6 +24,8 @@ const articleTopics = {
 const pages = [
   { path: "/", title: `Sensory Experience Design by ${AUTHOR} | ${BRAND}`, description: HOME_DESCRIPTION },
   { path: "/journal", title: `The Journal — Theatre, Culture & Sensory Experience | ${BRAND}`, description: "Virginia Cesarini’s observations on theatre, exhibitions, fashion and what it feels like to be an audience member or visitor." },
+  { path: "/privacy-policy", title: `Privacy Policy | ${BRAND}`, description: "How The Vibe Curator handles enquiries, website data and privacy rights." },
+  { path: "/cookie-policy", title: `Cookie Policy | ${BRAND}`, description: "Cookie and browser storage information for The Vibe Curator, including how external resources are loaded." },
   ...CONCEPTS.map((concept) => ({
     path: `/concepts/${concept.slug}`,
     title: conceptTopics[concept.slug] ? `${concept.title} — ${conceptTopics[concept.slug]} | ${BRAND}` : `${concept.title} | ${BRAND}`,

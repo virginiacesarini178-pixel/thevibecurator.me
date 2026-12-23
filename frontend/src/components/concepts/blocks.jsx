@@ -41,7 +41,7 @@ export const Article = ({ eyebrow, heading, paragraphs, subsections, rhythmTitle
                 </div>
                 {s.image && (
                   <div className="hidden md:block w-44 h-32 rounded-xl border border-gold/20 overflow-hidden opacity-80">
-                    <img src={s.image} alt="" className="w-full h-full object-cover" />
+                    <img crossOrigin="anonymous" src={s.image} alt="" className="w-full h-full object-cover" />
                   </div>
                 )}
               </div>
@@ -142,6 +142,7 @@ export const CaseHero = ({ concept }) => (
       <Reveal delay={0.15} className="mt-16">
         <div className="rounded-[2rem] border border-gold/20 overflow-hidden shadow-[0_30px_80px_rgba(0,0,0,0.55)]">
           <img
+            crossOrigin="anonymous"
             src={concept.hero.image}
             alt={concept.hero.imageAlt}
             className="w-full h-[320px] sm:h-[540px] object-cover"
@@ -220,6 +221,7 @@ export const ImageBreak = ({ src, alt, caption }) => (
           className="group rounded-[2rem] border border-gold/20 overflow-hidden shadow-[0_30px_80px_rgba(0,0,0,0.5)]"
         >
           <img
+            crossOrigin="anonymous"
             src={src}
             alt={alt}
             className="w-full h-[300px] sm:h-[500px] object-cover transition-transform duration-[1600ms] ease-out group-hover:scale-105"
@@ -265,7 +267,7 @@ export const Features = ({ eyebrow, heading, items }) => (
               </div>
               {f.image && (
                 <div className="hidden md:block w-40 h-28 rounded-xl border border-gold/20 overflow-hidden opacity-70 group-hover:opacity-100 transition-opacity duration-700">
-                  <img src={f.image} alt="" className="w-full h-full object-cover" />
+                  <img crossOrigin="anonymous" src={f.image} alt="" className="w-full h-full object-cover" />
                 </div>
               )}
             </div>
@@ -297,6 +299,7 @@ export const Senses = ({ eyebrow, heading, items }) => (
             >
               {s.image && (
                 <img
+                  crossOrigin="anonymous"
                   src={s.image}
                   alt=""
                   className="absolute inset-0 w-full h-full object-cover opacity-0 group-hover:opacity-15 transition-opacity duration-1000"
@@ -392,7 +395,7 @@ export const Editorial = ({ eyebrow, heading, paragraphs, image, imageAlt }) => 
       {image && (
         <Reveal delay={0.15}>
           <div className="rounded-[2rem] border border-gold/20 overflow-hidden shadow-[0_30px_80px_rgba(0,0,0,0.5)]">
-            <img src={image} alt={imageAlt} className="w-full h-[320px] sm:h-[460px] object-cover" />
+            <img crossOrigin="anonymous" src={image} alt={imageAlt} className="w-full h-[320px] sm:h-[460px] object-cover" />
           </div>
         </Reveal>
       )}
@@ -632,6 +635,7 @@ export const NextConcept = ({ next }) => (
           </div>
           <div className="rounded-[1.5rem] border border-gold/20 overflow-hidden shadow-[0_25px_60px_rgba(0,0,0,0.5)]">
             <img
+              crossOrigin="anonymous"
               src={next.cardImage}
               alt={next.title}
               className="w-full h-56 lg:h-64 object-cover transition-transform duration-[1400ms] ease-out group-hover:scale-105"
