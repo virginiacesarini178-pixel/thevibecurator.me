@@ -39,6 +39,7 @@ export const VibeStudies = () => (
             >
               <div className="overflow-hidden">
                 <img
+                  crossOrigin="anonymous"
                   src={c.cardImage}
                   alt={c.title}
                   className="w-full h-[280px] sm:h-[360px] object-cover transition-transform duration-[1400ms] ease-out group-hover:scale-105"

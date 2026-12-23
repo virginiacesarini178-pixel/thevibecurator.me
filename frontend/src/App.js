@@ -11,6 +11,7 @@ import HomePage from "@/pages/HomePage";
 import CaseStudyPage from "@/pages/CaseStudyPage";
 import JournalPage from "@/pages/JournalPage";
 import ArticlePage from "@/pages/ArticlePage";
+import { PrivacyPolicy, CookiePolicy } from "@/pages/Policies";
 import NotFound from "@/pages/NotFound";
 
 const ScrollManager = () => {
@@ -53,6 +54,8 @@ function App() {
           <Route path="/journal" element={<JournalPage />} />
           <Route path="/journal/:slug" element={<ArticlePage />} />
           <Route path="/concepts/:slug" element={<CaseStudyPage />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+          <Route path="/cookie-policy" element={<CookiePolicy />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       ) : <NotFound />}
