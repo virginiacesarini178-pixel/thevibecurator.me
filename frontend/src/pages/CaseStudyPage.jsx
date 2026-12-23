@@ -1,4 +1,5 @@
-import { useParams, Navigate } from "react-router-dom";
+import { useParams } from "react-router-dom";
+import NotFound from "@/pages/NotFound";
 import { getConcept, getNextConcept } from "../data/concepts";
 import {
   CaseHero,
@@ -38,7 +39,7 @@ const BLOCKS = {
 const CaseStudyPage = () => {
   const { slug } = useParams();
   const concept = getConcept(slug);
-  if (!concept) return <Navigate to="/" replace />;
+  if (!concept) return <NotFound />;
 
   return (
     <main data-testid={`case-study-${slug}`}>

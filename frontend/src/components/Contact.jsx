@@ -1,9 +1,8 @@
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import axios from "axios";
 import { Reveal, Eyebrow, EASE } from "./Reveal";
 
-const API = `${process.env.REACT_APP_BACKEND_URL}/api`;
+const FORM_NAME = "contact";
 
 const WORKING_ON = [
   "An existing space",
@@ -73,7 +72,11 @@ export const Contact = () => {
     setSending(true);
     setError("");
     try {
-      await axios.post(`${API}/contact`, form);
+      const response = await fetch("/__forms.html", {
+        method: "POST",
+        body: new URLSearchParams({ "form-name": FORM_NAME, ...form }),
+      });
+      if (!response.ok) throw new Error("Contact submission failed");
       setDone(true);
     } catch (e) {
       setError("Something didn’t go through. You can also write to hello@thevibecurator.me");

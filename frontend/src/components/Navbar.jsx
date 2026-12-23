@@ -37,6 +37,7 @@ export const Navbar = () => {
     <>
       <div className="fixed top-4 inset-x-0 z-50 flex justify-center px-3 sm:px-6">
         <motion.header
+          data-motion-intro
           initial={{ y: -80, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           transition={{ duration: 1, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}

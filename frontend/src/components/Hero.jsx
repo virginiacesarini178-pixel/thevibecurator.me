@@ -5,9 +5,7 @@ import { scrollToId } from "../lib/scroll";
 
 export const Hero = () => {
   const ref = useRef(null);
-  const [isDesktop, setIsDesktop] = useState(
-    () => typeof window !== "undefined" && window.matchMedia("(min-width: 1024px)").matches
-  );
+  const [isDesktop, setIsDesktop] = useState(false);
   useEffect(() => {
     const mq = window.matchMedia("(min-width: 1024px)");
     const update = () => setIsDesktop(mq.matches);
@@ -74,6 +72,7 @@ export const Hero = () => {
           </div>
 
           <motion.div
+            data-motion-intro
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 1.25, ease: [0.16, 1, 0.3, 1] }}

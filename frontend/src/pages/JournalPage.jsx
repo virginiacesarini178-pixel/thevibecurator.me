@@ -1,18 +1,8 @@
 import { Link } from "react-router-dom";
 import { ARTICLES } from "@/lib/journalData";
-import { usePageMeta } from "@/lib/usePageMeta";
 import { Reveal, Eyebrow } from "@/components/Reveal";
 
-const ARCHIVE_DESCRIPTION =
-  "Personal observations on theatre, exhibitions, fashion, sensory design and the experience of being an audience member, visitor or customer. Written by Virginia Cesarini.";
-
 const JournalPage = () => {
-  usePageMeta({
-    title: "The Journal | The Vibe Curator",
-    description: ARCHIVE_DESCRIPTION,
-    canonical: "https://thevibecurator.me/journal",
-  });
-
   return (
     <main
       data-testid="journal-page"

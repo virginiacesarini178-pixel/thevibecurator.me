@@ -1,24 +1,13 @@
-import { Link, useParams, Navigate } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 import { ARTICLES, getArticleBySlug } from "@/lib/journalData";
-import { usePageMeta } from "@/lib/usePageMeta";
+import NotFound from "@/pages/NotFound";
 import { LogoMark } from "@/components/LogoMark";
 
 const ArticlePage = () => {
   const { slug } = useParams();
   const article = getArticleBySlug(slug);
 
-  usePageMeta(
-    article
-      ? {
-          title: article.seoTitle || `${article.title} | The Journal | The Vibe Curator`,
-          description: article.seoDescription || article.excerpt,
-          canonical: article.canonical,
-          ogType: "article",
-        }
-      : {}
-  );
-
-  if (!article) return <Navigate to="/journal" replace />;
+  if (!article) return <NotFound />;
 
   const index = ARTICLES.findIndex((a) => a.slug === slug);
   const prev = index > 0 ? ARTICLES[index - 1] : null;
