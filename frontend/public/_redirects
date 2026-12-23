@@ -1,16 +1,5 @@
-# Netlify redirects for The Vibe Curator (CRA SPA + prerendered Journal).
-#
-# Netlify evaluates rules top-to-bottom. Static files that physically exist in
-# the publish directory (JS/CSS/images, /journal/index.html,
-# /journal/<slug>/index.html, robots.txt, sitemap.xml, etc.) are served
-# directly and are NOT rewritten, because existing files take precedence over
-# redirects unless a rule uses a forced (200!) rewrite.
-#
-# The prerendered Journal pages live at real paths, so Netlify serves them as
-# static HTML with their own <title>/meta/OG tags (LinkedIn/social crawlers get
-# the full page). The catch-all below therefore only handles routes that have
-# no physical file — i.e. the client-rendered SPA routes (/concepts/:slug and
-# any non-file path) — and hands them index.html so React Router can render.
+# Redirect the production Netlify hostname to the primary domain.
+https://thevibecurator.netlify.app/* https://thevibecurator.me/:splat 301!
 
-# SPA fallback: any path that is not a real file serves the app shell.
-/*  /index.html  200
+# Netlify Pretty URLs serve each generated flat HTML file at its extensionless
+# path. The generated 404.html handles missing paths without a 200 SPA fallback.

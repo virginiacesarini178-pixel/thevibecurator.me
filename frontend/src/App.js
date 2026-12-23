@@ -1,7 +1,8 @@
 import { useEffect } from "react";
 import Lenis from "lenis";
-import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
-import "@/App.css";
+import { Routes, Route, useLocation } from "react-router-dom";
+import { isPublishedPath } from "@/lib/pageMeta";
+import { usePageMeta } from "@/lib/usePageMeta";
 import { setLenis, scrollToTop } from "@/lib/scroll";
 import { CustomCursor } from "@/components/CustomCursor";
 import { Navbar } from "@/components/Navbar";
@@ -10,6 +11,7 @@ import HomePage from "@/pages/HomePage";
 import CaseStudyPage from "@/pages/CaseStudyPage";
 import JournalPage from "@/pages/JournalPage";
 import ArticlePage from "@/pages/ArticlePage";
+import NotFound from "@/pages/NotFound";
 
 const ScrollManager = () => {
   const { pathname, hash } = useLocation();
@@ -20,6 +22,9 @@ const ScrollManager = () => {
 };
 
 function App() {
+  const { pathname } = useLocation();
+  usePageMeta(pathname);
+
   useEffect(() => {
     const lenis = new Lenis({ duration: 1.35, smoothWheel: true });
     setLenis(lenis);
@@ -39,18 +44,19 @@ function App() {
   return (
     <div className="bg-ink min-h-screen" data-testid="app-root">
       <div className="grain-overlay" aria-hidden="true" />
-      <BrowserRouter>
-        <ScrollManager />
-        <CustomCursor />
-        <Navbar />
+      <ScrollManager />
+      <CustomCursor />
+      <Navbar />
+      {isPublishedPath(pathname) ? (
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/journal" element={<JournalPage />} />
           <Route path="/journal/:slug" element={<ArticlePage />} />
           <Route path="/concepts/:slug" element={<CaseStudyPage />} />
+          <Route path="*" element={<NotFound />} />
         </Routes>
-        <Footer />
-      </BrowserRouter>
+      ) : <NotFound />}
+      <Footer />
     </div>
   );
 }

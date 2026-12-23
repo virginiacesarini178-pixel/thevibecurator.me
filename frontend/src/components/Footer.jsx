@@ -15,7 +15,7 @@ export const Footer = () => (
       <p className="font-sans text-[11px] uppercase tracking-[0.25em] text-cream/35">
         Sensory Experience Design · UK &amp; International · Remote-first
       </p>
-      <p className="font-sans text-[11px] text-cream/30">
+      <p className="font-sans text-[11px] text-cream/30" suppressHydrationWarning>
         © {new Date().getFullYear()} Virginia Cesarini
       </p>
     </div>

@@ -65,7 +65,7 @@
     "start": "craco start",
     "build": "craco build",
     "test": "craco test",
-    "postbuild": "node scripts/prerender-journal.js"
+    "postbuild": "node scripts/prerender-site.cjs"
   },
   "browserslist": {
     "production": [

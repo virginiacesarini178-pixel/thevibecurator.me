@@ -1,49 +1,46 @@
 import { useEffect } from "react";
+import { getPageMeta, metadataTags } from "./pageMeta";
 
-const SITE_URL = "https://thevibecurator.me";
-const OG_IMAGE = `${SITE_URL}/og-image.jpg`;
-
-function upsert(attr, key, content) {
-  let el = document.head.querySelector(`meta[${attr}="${key}"]`);
-  if (!el) {
-    el = document.createElement("meta");
-    el.setAttribute(attr, key);
-    document.head.appendChild(el);
-  }
-  el.setAttribute("content", content);
-}
-
-// Sets document title + meta/OG/canonical for client-side (preview) renders.
-// In production the prerendered HTML already carries these; this keeps the
-// SPA correct when navigating client-side between routes.
-export function usePageMeta({ title, description, canonical, ogType = "website" }) {
+export function usePageMeta(pathname) {
   useEffect(() => {
-    const prevTitle = document.title;
-    if (title) document.title = title;
-    if (description) upsert("name", "description", description);
-    if (canonical) {
-      let link = document.head.querySelector('link[rel="canonical"]');
-      if (!link) {
-        link = document.createElement("link");
-        link.setAttribute("rel", "canonical");
-        document.head.appendChild(link);
+    const meta = getPageMeta(pathname);
+    document.title = meta.title;
+
+    for (const [attribute, name, content] of metadataTags(meta)) {
+      // The preview indexing directive is deploy-wide and must survive navigation.
+      let element = document.head.querySelector(`meta[${attribute}="${name}"]`);
+      if (name === "robots" && element?.content === "noindex, nofollow") continue;
+      if (!content) {
+        element?.remove();
+        continue;
       }
-      link.setAttribute("href", canonical);
+      if (!element) {
+        element = document.createElement("meta");
+        element.setAttribute(attribute, name);
+        document.head.appendChild(element);
+      }
+      element.content = content;
     }
-    const og = [
-      ["og:title", title],
-      ["og:description", description],
-      ["og:url", canonical],
-      ["og:image", OG_IMAGE],
-      ["og:type", ogType],
-      ["twitter:card", "summary_large_image"],
-      ["twitter:title", title],
-      ["twitter:description", description],
-      ["twitter:image", OG_IMAGE],
-    ];
-    og.forEach(([k, v]) => v && upsert(k.startsWith("og:") ? "property" : "name", k, v));
-    return () => {
-      document.title = prevTitle;
-    };
-  }, [title, description, canonical, ogType]);
+
+    let canonical = document.head.querySelector('link[rel="canonical"]');
+    let schema = document.getElementById("page-schema");
+    if (!meta.canonical) {
+      canonical?.remove();
+      schema?.remove();
+      return;
+    }
+    if (!canonical) {
+      canonical = document.createElement("link");
+      canonical.rel = "canonical";
+      document.head.appendChild(canonical);
+    }
+    canonical.href = meta.canonical;
+    if (!schema) {
+      schema = document.createElement("script");
+      schema.type = "application/ld+json";
+      schema.id = "page-schema";
+      document.head.appendChild(schema);
+    }
+    schema.textContent = JSON.stringify(meta.schema);
+  }, [pathname]);
 }

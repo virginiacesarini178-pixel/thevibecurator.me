@@ -1,7 +1,9 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { BrowserRouter } from "react-router-dom";
 import "@/index.css";
+import "@/App.css";
 import App from "@/App";
 
 const queryClient = new QueryClient({
@@ -17,13 +19,14 @@ const rootElement = document.getElementById("root");
 const app = (
   <React.StrictMode>
     <QueryClientProvider client={queryClient}>
-      <App />
+      <BrowserRouter>
+        <App />
+      </BrowserRouter>
     </QueryClientProvider>
   </React.StrictMode>
 );
 
-// Journal pages are prerendered to static HTML at build time; hydrate over
-// that markup. All other routes have an empty #root and mount normally.
+// The production pages contain the same tree rendered with a static router.
 if (rootElement.hasChildNodes()) {
   ReactDOM.hydrateRoot(rootElement, app);
 } else {
